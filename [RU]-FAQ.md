@@ -2,7 +2,7 @@
 
 `Данный ответ актуален, только для случаев, если вы используете браузер Chrome, Edge, Opera и прочие хромоподобные браузеры, или одно из следующих расширений: VioletMonkey, FireMonkey, GreaseMonkey, AdGuard, UserScripts.`
 
- Как раз для этого случая была создана [Cloudflare-версия расширения](https://raw.githubusercontent.com/ilyhalight/voice-over-translation/master/dist/vot-cloudflare.user.js). Благодаря ей все запросы проходят через специальный cloudflare-воркер, который служит прокси. Так же, благодаря ему расширением могут пользоваться люди, у которых сервера Яндекса были заблокированы.
+Как раз для этого случая была создана [Cloudflare-версия расширения](https://raw.githubusercontent.com/ilyhalight/voice-over-translation/master/dist/vot-cloudflare.user.js). Благодаря ей все запросы проходят через специальный cloudflare-воркер, который служит прокси. Так же, благодаря ему расширением могут пользоваться люди, у которых сервера Яндекса были заблокированы.
 
 ## Я хочу создать свой Cloudflare-воркер, что мне делать?
 
