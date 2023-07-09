@@ -9,5 +9,5 @@ Text instructions:
 6. Enter the desired name for the subdomain and click the blue "Deploy" button
 7. If everything went well, then you will have a choice of two buttons "Configure worker" and "Edit code", you need to select "Edit code"
 8. In the browser text editor that opens, replace the entire contents of the worker file.js on the contents of the file [CloudWorker.js](https://github.com/ilyhalight/voice-over-translation/blob/master/CloudWorker.js)
-9. Save the code using Ctrl +S and click on the blue "Save and deploy" button
+9. Save the code using Ctrl+S and click on the blue "Save and deploy" button
 10. That's it, now all you have to do is change the code "vot.toil-dump.workers.dev" to your worker's domain
