@@ -1,0 +1,122 @@
+На данной странице вы можете увидеть список поддерживаемых сайтов и их ограничения. 
+
+## YouTube
+Является главным поддерживаемым веб-сайтом и имеет некоторые свои дополнительные функции.
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+1. [www.youtube.com](https://www.youtube.com)
+2. [m.youtube.com](https://m.youtube.com)
+3. [www.youtube-nocookie.com](https://www.youtube-nocookie.com)
+
+Доступные пути:
+1. /watch
+2. /embed
+3. /?v=VIDEO_ID
+
+Дополнительные функции:
+1. Синхронизация громкости видео с громкостью перевода
+2. Запрет перевода видео с родного языка
+
+Ограничения:
+1. Shorts не поддерживаются (/shorts)
+2. Не работает в предпросмотре видео
+
+## Twitch
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+1. [www.twitch.tv](https://www.twitch.tv)
+2. [m.twitch.tv](https://m.twitch.tv)
+3. [player.twitch.tv](https://player.twitch.tv)
+4. [clips.twitch.tv](https://clips.twitch.tv)
+
+Доступные пути:
+1. /videos
+2. /embed
+3. /NICKNAME/clip
+4. /?video=VIDEO_ID (используется только для player.twitch.tv)
+
+## ВКонтакте
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+1. [vk.ru](https://vk.ru)
+2. [vk.com](https://vk.com)
+3. [m.vk.com](https://m.vk.com)
+
+Доступные пути:
+1. /video-xxxxxxxxx_xxxxxxxxx
+2. /?z=VIDEO_ID
+3. /video_ext.php?oid=VIDEO_ID_PART_ONE&id=VIDEO_ID_PART_TWO (используется для встроенных видео)
+
+Ограничения:
+1. При переходе на следующее видео может понадобиться двойное нажатие на кнопку
+2. Недоступен перевод видео встроенных в беседы, ленту или стену профиля/группы
+3. Недоступен перевод на мобильной версии сайта (нужно использовать режим для ПК)
+4. Недоступен перевод VK Clips
+
+## Twitter
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+1. [twitter.com](https://twitter.com)
+
+Доступные пути:
+1. /status
+
+Ограничения:
+1. Перевод в ленте и комментариях не работает (Работает только в открытых видео)
+
+## 9GAG
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+1. [9gag.com](https://9gag.com)
+
+Доступные пути:
+1. /gag
+
+Ограничения:
+1. Перевод в ленте не работает (Работает только в открытых видео)
+
+## Rutube
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+1. [rutube.ru](https://rutube.ru)
+
+Доступные пути:
+1. /video
+2. /play/embed
+
+## Bilibili
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+1. [bilibili.com](https://bilibili.com)
+
+Доступные пути:
+1. /video
+2. /?bvid=VIDEO_ID (используется для встроенных видео)
+
+## Видео Mail.ru
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+1. [my.mail.ru](https://my.mail.ru)
+
+Доступные пути:
+1. /v/NICKNAME/video
+2. /mail/NICKNAME/video
+3. TODO: добавить https://my.mail.ru/video/embed/VIDEO_ID
+
+TODO: написать для XVideos, Pornhub, Alternative YouTube Frontend (Invidious, Piped), Facebook, Vimeo + англ версия
