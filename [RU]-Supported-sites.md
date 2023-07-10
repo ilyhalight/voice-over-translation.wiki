@@ -39,7 +39,7 @@
 3. /NICKNAME/clip
 4. /?video=VIDEO_ID (используется только для player.twitch.tv)
 
-## ВКонтакте
+## VK
 
 Статус: [✅] Работает
 
