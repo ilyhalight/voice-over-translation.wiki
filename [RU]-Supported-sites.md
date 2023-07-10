@@ -199,5 +199,3 @@
 
 Ограничения:
 1. Для работы в хромоподобных браузерах может быть необходимо дополнительное **[расширение](https://chrome.google.com/webstore/detail/disable-content-security/ieelmcmcagommplceebfedjlakkhpden/related)**
-
-TODO: написать англ версию
