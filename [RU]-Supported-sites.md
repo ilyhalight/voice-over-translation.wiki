@@ -119,4 +119,85 @@
 2. /mail/NICKNAME/video
 3. TODO: добавить https://my.mail.ru/video/embed/VIDEO_ID
 
-TODO: написать для XVideos, Pornhub, Alternative YouTube Frontend (Invidious, Piped), Facebook, Vimeo + англ версия
+## Vimeo
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+1. [vimeo.com](https://vimeo.com)
+
+Доступные пути:
+1. /VIDEO_ID
+2. /CHANNEL_ID/VIDEO_ID
+
+Ограничения:
+1. Не доступен перевод для player.vimeo.com из-за строгого CSP
+
+## PornHub
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+1. [pornhub.com](https://pornhub.com)
+
+Доступные пути:
+1. /view_video.php?viewkey=
+2. /embed
+
+Ограничения:
+1. Не доступен перевод для PH Premium
+
+## XVideos
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+1. [xvideos.com](https://xvideos.com)
+
+Доступные пути:
+1. /VIDEO_ID/VIDEO_NAME
+
+Ограничения:
+1. Для работы в хромоподобных браузерах может быть необходимо дополнительное **[расширение](https://chrome.google.com/webstore/detail/disable-content-security/ieelmcmcagommplceebfedjlakkhpden/related)**
+
+## FaceBook
+
+Статус: [❌] Не работает
+
+## TikTok
+
+Статус: [❌] Не работает
+
+## Alternative YouTube Frontends
+
+### Piped
+Статус: [✅] Работает
+
+Доступные (под)домены:
+1. [piped.video](https://piped.video)
+2. и некоторые другие (можете добавить свои инстансы)
+
+Доступные пути:
+1. /watch
+2. /embed
+3. /?v=VIDEO_ID
+
+Ограничения:
+1. Для работы в хромоподобных браузерах может быть необходимо дополнительное **[расширение](https://chrome.google.com/webstore/detail/disable-content-security/ieelmcmcagommplceebfedjlakkhpden/related)**
+
+### Invidious
+Статус: [✅] Работает
+
+Доступные (под)домены:
+1. [inv.vern.cc](https://inv.vern.cc)
+2. и некоторые другие (можете добавить свои инстансы)
+
+Доступные пути:
+1. /watch
+2. /embed
+3. /?v=VIDEO_ID
+
+Ограничения:
+1. Для работы в хромоподобных браузерах может быть необходимо дополнительное **[расширение](https://chrome.google.com/webstore/detail/disable-content-security/ieelmcmcagommplceebfedjlakkhpden/related)**
+
+TODO: написать англ версию
