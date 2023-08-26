@@ -160,6 +160,35 @@ Available paths:
 Limitations:
 1. To work in chrome-like browsers, you may need an additional **[extension](https://chrome.google.com/webstore/detail/disable-content-security/ieelmcmcagommplceebfedjlakkhpden/related)**
 
+## Coursera
+
+Status: [✅] Working
+
+Available (sub)domains:
+1. [coursera.org](https://coursera.org)
+
+Available paths:
+1. /learn/NAME/lecture/XXXX
+
+Limitations:
+1. To work, you need to be logged in to your Coursera account.
+2. If the course does not have subtitles in your language, the translation will not be performed.
+
+## Udemy
+
+Status: [⚠️] Requires additional actions to work
+
+Available (sub)domains:
+1. [udemy.com](https://www.udemy.com)
+
+Available paths:
+1. /course/NAME/learn/lecture/XXXX
+
+Limitations:
+1. To work, [you need to set Access Token](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-Where-to-get-Udemy-Access-Token%3F).
+2. To work, you need to be logged into a Udemy account.
+3. If the course does not have subtitles in your language, the translation will not be performed.
+
 ## FaceBook
 
 Status: [❌] Not working
