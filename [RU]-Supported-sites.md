@@ -160,6 +160,35 @@
 Ограничения:
 1. Для работы в хромоподобных браузерах может быть необходимо дополнительное **[расширение](https://chrome.google.com/webstore/detail/disable-content-security/ieelmcmcagommplceebfedjlakkhpden/related)**
 
+## Coursera
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+1. [coursera.org](https://coursera.org)
+
+Доступные пути:
+1. /learn/NAME/lecture/XXXX
+
+Ограничения:
+1. Для работы необходимо быть авторизованным в Udemy аккаунт.
+2. Если у курса нету субтитров на вашем языке, то перевод не будет выполнен.
+
+## Udemy
+
+Статус: [⚠️] Требует дополнительных действий для работы
+
+Доступные (под)домены:
+1. [udemy.com](https://www.udemy.com)
+
+Доступные пути:
+1. /course/NAME/learn/lecture/XXXX
+
+Ограничения:
+1. Для работы [необходимо установить Access Token](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-Where-to-get-Udemy-Access-Token%3F).
+2. Для работы необходимо быть авторизованным в Udemy аккаунт.
+3. Если у курса нету субтитров на вашем языке, то перевод не будет выполнен.
+
 ## FaceBook
 
 Статус: [❌] Не работает
