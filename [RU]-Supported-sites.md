@@ -186,7 +186,7 @@
 
 Ограничения:
 1. Для работы [необходимо установить Access Token](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-Where-to-get-Udemy-Access-Token%3F).
-2. Для работы необходимо быть авторизованным в Udemy аккаунт.
+2. Для работы необходимо быть авторизованным в Udemy аккаунте.
 3. Если у курса нету субтитров на вашем языке, то перевод не будет выполнен.
 
 ## FaceBook
