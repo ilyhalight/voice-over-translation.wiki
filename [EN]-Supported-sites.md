@@ -195,7 +195,33 @@ Status: [❌] Not working
 
 ## TikTok
 
-Status: [❌] Not working
+Status: [✅] Working
+
+Available (sub)domains:
+1. [tiktok.com](https://tiktok.com)
+
+Available paths:
+1. /@NICK/video/VIDEO_ID
+
+Limitations:
+1. Translation in the feed does not work (Works only in open videos)
+
+## Alternative TikTok Frontends
+
+### ProxyTok
+
+Status: [✅] Working
+
+Available (sub)domains:
+1. [proxitok.pabloferreiro.es](https://proxitok.pabloferreiro.es)
+2. and some others (you can add your own instances)
+
+Available paths:
+1. /@NICK/video/VIDEO_ID
+
+Limitations:
+1. Translation in the feed does not work (Works only in open videos)
+
 
 ## Alternative YouTube Frontends
 
