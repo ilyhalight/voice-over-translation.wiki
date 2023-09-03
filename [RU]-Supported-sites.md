@@ -209,6 +209,7 @@
 ## Alternative TikTok Frontends
 
 ### ProxyTok
+
 Статус: [✅] Работает
 
 Доступные (под)домены:
