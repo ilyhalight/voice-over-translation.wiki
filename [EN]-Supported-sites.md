@@ -149,7 +149,7 @@ Limitations:
 
 ## XVideos
 
-Status: [✅] Working
+Status: [⚠️] Requires additional actions to work in chrome-like browsers
 
 Available (sub)domains:
 1. [xvideos.com](https://xvideos.com)
@@ -206,6 +206,19 @@ Available paths:
 Limitations:
 1. Translation in the feed does not work (Works only in open videos)
 
+## Rumble
+
+Status: [✅] Working
+
+Available (sub)domains:
+1. [rumble.com](https://rumble.com)
+
+Available paths:
+1. *
+
+Limitations:
+1. Stream translation doesn't work
+
 ## Alternative TikTok Frontends
 
 ### ProxyTok
@@ -227,7 +240,7 @@ Limitations:
 
 ### Piped
 
-Status: [✅] Working
+Status: [⚠️] Requires additional actions to work in chrome-like browsers
 
 Available (sub)domains:
 1. [piped.video](https://piped.video)
@@ -243,7 +256,7 @@ Limitations:
 
 ### Invidious
 
-Status: [✅] Working
+Status: [⚠️] Requires additional actions to work in chrome-like browsers
 
 Available (sub)domains:
 1. [inv.vern.cc](https://inv.vern.cc)
