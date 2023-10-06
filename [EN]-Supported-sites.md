@@ -221,7 +221,7 @@ Limitations:
 
 ## Alternative TikTok Frontends
 
-### ProxyTok
+### ProxiTok
 
 Status: [✅] Working
 
