@@ -221,7 +221,7 @@
 
 ## Alternative TikTok Frontends
 
-### ProxyTok
+### ProxiTok
 
 Статус: [✅] Работает
 
