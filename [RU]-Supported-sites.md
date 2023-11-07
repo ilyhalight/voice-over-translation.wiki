@@ -9,6 +9,7 @@
 1. [www.youtube.com](https://www.youtube.com)
 2. [m.youtube.com](https://m.youtube.com)
 3. [www.youtube-nocookie.com](https://www.youtube-nocookie.com)
+4. [www.youtubekids.com](https://www.youtubekids.com)
 
 Доступные пути:
 1. /watch
