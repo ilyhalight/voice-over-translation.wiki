@@ -241,6 +241,9 @@ Available (sub)domains:
 Available paths:
 1. *
 
+Limitations:
+1. You will not be able to add some modified instances, for example, libre.video.
+
 ## Dailymotion
 
 Status: [⚠️] Works with limitations
