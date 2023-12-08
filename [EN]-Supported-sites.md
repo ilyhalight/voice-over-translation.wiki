@@ -220,6 +220,66 @@ Available paths:
 Limitations:
 1. Stream translation doesn't work
 
+## EPorner
+
+Status: [✅] Working
+
+Available (sub)domains:
+1. [eporner.com](https://www.eporner.com)
+
+Available paths:
+1. *
+
+## Peertube
+
+Status: [✅] Working
+
+Available (sub)domains:
+1. [tube.shanti.cafe](https://tube.shanti.cafe)
+2. and some others (you can add your own instances)
+
+Available paths:
+1. *
+
+## Dailymotion
+
+Status: [⚠️] Works with limitations
+
+Available (sub)domains:
+1. [geo.dailymotion.com](https://geo.dailymotion.com) (embedded player, on www.dailymotion.com It works)
+
+Available paths:
+1. *
+
+Limitations:
+1. Reload the page before translating the video, otherwise you risk translating one of the old videos you watched. I haven't found a way to fix it.
+
+## Trovo
+
+Status: [✅] Working
+
+Available (sub)domains:
+1. [trovo.live](https://trovo.live) 
+
+Available paths:
+1. /s/NICK/VIDEO_ID
+
+Limitations:
+1. Stream translation doesn't work
+
+## Yandex Disk
+
+Status: [✅] Working
+
+Available (sub)domains:
+1. [disk.yandex.ru](https://disk.yandex.ru) 
+
+Available paths:
+1. /i/FILE_ID
+
+Limitations:
+1. It only works with public links
+
 ## Alternative TikTok Frontends
 
 ### ProxiTok
