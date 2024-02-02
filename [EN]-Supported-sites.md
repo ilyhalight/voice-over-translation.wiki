@@ -272,7 +272,7 @@ Limitations:
 
 ## Yandex Disk
 
-Status: [✅] Working
+Status: [⚠️] Works with limitations
 
 Available (sub)domains:
 1. [disk.yandex.ru](https://disk.yandex.ru) 
@@ -281,7 +281,8 @@ Available paths:
 1. /i/FILE_ID
 
 Limitations:
-1. It only works with public links
+1. To work, you need to change the option "Add TM to CSP security policy" to "Yes" (Tampermonkey -> Settings -> Configuration mode: "Experienced" -> Add TM to CSP Security Policy: "Yes")
+2. It only works with public links
 
 ## Alternative TikTok Frontends
 
