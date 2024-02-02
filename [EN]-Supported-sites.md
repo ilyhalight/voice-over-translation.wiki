@@ -60,6 +60,16 @@ Limitations:
 3. Translation is not available on the mobile version of the site (you need to use the PC mode)
 4. VK Clips translation is unavailable
 
+## OK
+
+Status: [✅] Working
+
+Available (sub)domains:
+1. [ok.ru](https://ok.ru)
+
+Available paths:
+1. /video/VIDEO_ID
+
 ## Twitter
 
 Status: [✅] Working
