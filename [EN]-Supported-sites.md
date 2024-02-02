@@ -284,6 +284,16 @@ Limitations:
 1. To work, you need to change the option "Add TM to CSP security policy" to "Yes" (Tampermonkey -> Settings -> Configuration mode: "Experienced" -> Add TM to CSP Security Policy: "Yes")
 2. It only works with public links
 
+## Coursehunter
+
+Status: [✅] Working
+
+Available (sub)domains:
+1. [coursehunter.net](https://coursehunter.net/) 
+
+Available paths:
+1. /course/COURSE_ID
+
 ## Alternative TikTok Frontends
 
 ### ProxiTok
