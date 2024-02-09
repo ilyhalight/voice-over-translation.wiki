@@ -213,7 +213,7 @@ Available paths:
 1. /*/reel/*
 
 Limitations:
-1. To work, you need to completely disable CSP for Twitter. You can use both third-party extensions that allow you to disable CSP for a specific site, or use cutting CSP using Tampermonkey.
+1. To work, you need to completely disable CSP for Facebook. You can use both third-party extensions that allow you to disable CSP for a specific site, or use cutting CSP using Tampermonkey.
 
 ## TikTok
 
