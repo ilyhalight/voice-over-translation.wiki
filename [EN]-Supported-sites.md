@@ -72,7 +72,7 @@ Available paths:
 
 ## Twitter
 
-Status: [✅] Working
+Status: [⚠️] Requires additional actions to work 
 
 Available (sub)domains:
 1. [twitter.com](https://twitter.com)
@@ -81,7 +81,8 @@ Available paths:
 1. /status
 
 Limitations:
-1. Translation in the feed and comments does not work (Works only in open videos)
+1. To work, you need to completely disable CSP for Twitter. You can use both third-party extensions that allow you to disable CSP for a specific site, or use cutting CSP using Tampermonkey.
+2. Translation in the feed and comments doesn't work (Works only in open videos)
 
 ## 9GAG
 
