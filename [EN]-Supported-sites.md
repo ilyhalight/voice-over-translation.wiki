@@ -203,7 +203,17 @@ Limitations:
 
 ## FaceBook
 
-Status: [❌] Not working
+Status: [⚠️] Requires additional actions to work
+
+Available (sub)domains:
+1. [facebook.com](https://www.facebook.com)
+
+Available paths:
+1. /*/videos/*
+1. /*/reel/*
+
+Limitations:
+1. To work, you need to completely disable CSP for Twitter. You can use both third-party extensions that allow you to disable CSP for a specific site, or use cutting CSP using Tampermonkey.
 
 ## TikTok
 
