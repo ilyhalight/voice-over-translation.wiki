@@ -1,1 +1,0 @@
-Перенесено в https://github.com/FOSWLY/vot-worker
