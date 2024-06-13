@@ -1,35 +1,59 @@
-## What should I do if I installed the extension, but it says "Failed to request video translation"? Or why do I need the cloudflare extension version?
+## What should I do if I installed the extension, but it says "Failed to request video translation"? Or why do I need the cloudflare version of the extension?
 
-`This answer is relevant only if you use Chrome, Edge, Opera and other chrome-like browsers, or one of the following extensions: VioletMonkey, FireMonkey, GreaseMonkey, AdGuard, UserScripts.``
+> [!TIP]
+> This answer is relevant if you are a user of Violetmonkey, FireMonkey, GreaseMonkey, AdGuard, OrangeMonkey, UserScripts and some specific browsers. It will also be relevant for users with blocked Yandex servers.
 
-Just for this case, the [Cloudflare version](https://raw.githubusercontent.com/ilyhalight/voice-over-translation/master/dist/vot-cloudflare.user.js) was created. Thanks to it, all requests go through a special cloudflare worker, which serves as a proxy. Also, thanks to him, the extension can be used by people whose Yandex servers have been blocked.
+A [Cloudflare version of the extension](https://raw.githubusercontent.com/ilyhalight/voice-over-translation/master/dist/vot-cloudflare.user.js) was created for this case. Thanks to her, all requests go through a special [vot-worker](https://github.com/FOSWLY/vot-worker).
 
-## I want to create my own Cloudflare worker, what should I do?
+## I don't have an extension button, what should I do?
 
-You can easily create your own worker just by following [these instructions](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-Deploy-CloudflareWorker).
+1. Check that the loader (Tampermonkey, etc.) and the extension itself are enabled
+2. Check that Tampermonkey does not ask you to enable Developer mode
+3. Check the console for errors
+4. Still not working? Create an [Issue](https://github.com/ilyhalight/voice-over-translation/issues) and describe in detail all the steps for playback, as well as do not forget to add console logs
 
-## I have an idea about the extension, where can I highlight it?
+## When activating the translation, it says "The audio format is not supported" ("Формат аудио не поддерживается")
 
-You can highlight all your ideas, suggestions and mistakes in [Issues](https://github.com/ilyhalight/voice-over-translation/issues).
+There may be several possible solutions to solve this problem:
 
-## The translation button doesn't work for me, what should I do?
+1. Enable the addition of extensions to the CSP policy via Tampermonkey
 
-This option may not help in all cases, but it still takes place. Try the following:
-   1. Go to Developer Tools (F12 или Ctrl+Shift+I)
-   2. Go to  Application P.S. Some browsers do not have this option. In them, you must immediately go to Storage.
-   3. Select Storage
-   4. Select IndexedDB
-   5. Click LMB on the line labeled  VOT (in Firefox you need to click RMB)
-   6. Click Delete Database
-   7. Reload the page
+    1.1. Enable the "Advanced" configuration mode in Tampermonkey
 
-## When activating the translation, it writes "The audio format is not supported"
+    1.2. In the "Add TM to CSP" list, set the value to "Yes"
 
-Try several solutions:
-  1. **[Check](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-Supported-sites)** that the site where you are translating does not require additional actions in the form of disabling CSP.
-  2. If your Yandex servers are blocked, then install [Cloudflare version](https://raw.githubusercontent.com/ilyhalight/voice-over-translation/master/dist/vot-cloudflare.user.js) and enable audio proxying in the settings. Or use a VPN/Proxy.
+    1.3. Click on the "Save" button
+
+    1.4. Reload the video page
+
+  2. If your Yandex servers are blocked, then install [Cloudflare version of the extension](https://raw.githubusercontent.com/ilyhalight/voice-over-translation/master/dist/vot-cloudflare.user.js) and enable audio proxying in the settings.
+
+  3. **[Check](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-Supported-sites)**, that the site where you are translating does not require additional actions in the form of a complete shutdown of CSP.
+
+## Is there any way to translate local videos?
+
+No. Due to the fact that Yandex needs access to the video for translation, you cannot translate a local video unless you upload it to some video hosting service.
+
+## Is there any way to change the final voiceover? (change the voice, correct mistakes, etc.)
+
+No. Voice acting takes place on Yandex servers and cannot be influenced in any way.
+
+## I have an idea about the extension, where can I say it?
+
+> [!WARNING]
+> Don't forget to check that there hasn't been such an offer yet.
+
+You can write all your ideas about the extension in [Issues](https://github.com/ilyhalight/voice-over-translation/issues).
 
 ## How do I download a video with a translation?
 
-For this purpose, a special console utility [VOT-CLI](https://github.com/FOSWLY/vot-cli) has been created.
+A special console utility [VOT-CLI](https://github.com/FOSWLY/vot-cli) has been created for this purpose
 
+## I want to create and use my vot-worker, what should I do?
+
+> [!TIP]
+> You may only need your vot-worker for the [Cloudflare version of the extension](https://raw.githubusercontent.com/ilyhalight/voice-over-translation/master/dist/vot-cloudflare.user.js)
+
+To deploy your vot-worker, we recommend that you familiarize yourself with the [vot-worker](https://github.com/FOSWLY/vot-worker) repository. Detailed instructions are described in the corresponding folder inside the worker repository.
+
+To change the worker's domain, open the extension menu on any site and enter the vot-worker address at the very bottom.
