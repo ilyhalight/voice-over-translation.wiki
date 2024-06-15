@@ -1,364 +1,590 @@
-На данной странице вы можете увидеть список поддерживаемых сайтов и их ограничения. 
-
-## YouTube
-Является главным поддерживаемым веб-сайтом и имеет некоторые свои дополнительные функции.
+## Youtube
 
 Статус: [✅] Работает
 
 Доступные (под)домены:
-1. [www.youtube.com](https://www.youtube.com)
-2. [m.youtube.com](https://m.youtube.com)
-3. [www.youtube-nocookie.com](https://www.youtube-nocookie.com)
-4. [www.youtubekids.com](https://www.youtubekids.com)
 
-Доступные пути:
-1. /watch
-2. /embed
-3. /?v=VIDEO_ID
+- `(www.)?youtube.com`
+- `(www.)?youtube-nocookie.com`
+- `(www.)?youtubekids.com`
+- `m.youtube.com`
 
-Дополнительные функции:
-1. Синхронизация громкости видео с громкостью перевода
-2. Запрет перевода видео с родного языка
+Доступные (под)домены:
+
+- /watch
+- /embed
+- /shorts
+- /live
+- ?v=VIDEO_ID
 
 Ограничения:
-1. Shorts не поддерживаются (/shorts)
-2. Не работает в предпросмотре видео
+
+- Не работает в предпросмотре видео
+
+## Tiktok
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `(www.)?tiktok.com`
+
+Доступные (под)домены:
+
+- /@NICKNAME/video/VIDEO_ID
+
+Ограничения:
+
+- Не работает перевод в ленте (Работает только в открытых видео)
+
+## Proxitok
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `proxitok.pabloferreiro.es`
+- `proxitok.pussthecat.org`
+- `tok.habedieeh.re`
+- `proxitok.esmailelbob.xyz`
+- `proxitok.privacydev.net`
+- `tok.artemislena.eu`
+- `tok.adminforge.de`
+- `tik.hostux.net`
+- `tt.vern.cc`
+- `cringe.whatever.social`
+- `proxitok.lunar.icu`
+- `proxitok.privacy.com.de`
+
+Доступные (под)домены:
+
+- /@NICKNAME/video/VIDEO_ID
 
 ## Twitch
 
 Статус: [✅] Работает
 
 Доступные (под)домены:
-1. [www.twitch.tv](https://www.twitch.tv)
-2. [m.twitch.tv](https://m.twitch.tv)
-3. [player.twitch.tv](https://player.twitch.tv)
-4. [clips.twitch.tv](https://clips.twitch.tv)
 
-Доступные пути:
-1. /videos
-2. /embed
-3. /NICKNAME/clip
-4. /?video=VIDEO_ID (используется только для player.twitch.tv)
-
-## VK
-
-Статус: [✅] Работает
+- `m.twitch.tv`
+- `www.twitch.tv`
+- `clips.twitch.tv`
+- `player.twitch.tv`
 
 Доступные (под)домены:
-1. [vk.ru](https://vk.ru)
-2. [vk.com](https://vk.com)
-3. [m.vk.com](https://m.vk.com)
 
-Доступные пути:
-1. /video-xxxxxxxxx_xxxxxxxxx
-2. /?z=VIDEO_ID
-3. /video_ext.php?oid=VIDEO_ID_PART_ONE&id=VIDEO_ID_PART_TWO (используется для встроенных видео)
+- /videos
+- /embed
+- /NICKNAME/clip
+- ?v=VIDEO_ID (player.twitch.tv)
 
 Ограничения:
-1. При переходе на следующее видео может понадобиться двойное нажатие на кнопку
-2. Недоступен перевод видео встроенных в беседы, ленту или стену профиля/группы
-3. Недоступен перевод на мобильной версии сайта (нужно использовать режим для ПК)
-4. Недоступен перевод VK Clips
 
-## OK
+- Не доступен перевод прямых трансляций
+
+## Xvideos
 
 Статус: [✅] Работает
 
 Доступные (под)домены:
-1. [ok.ru](https://ok.ru)
 
-Доступные пути:
-1. /video/VIDEO_ID
-
-## Twitter
-
-Статус: [⚠️] Требует дополнительных действий для работы
+- `www.xvideos.com`
 
 Доступные (под)домены:
-1. [twitter.com](https://twitter.com)
 
-Доступные пути:
-1. /status
+- /VIDEO_ID/VIDEO_NAME
 
 Ограничения:
-1. Для работы необходимо полностью отключить CSP для Twitter. Можно использовать как сторонние расширения, которые позволяют отключить CSP для конкретного сайта, так и использовать вырезание CSP с помощью Tampermonkey
-2. Перевод в ленте и комментариях не работает (Работает только в открытых видео)
 
-## 9GAG
+- Для работы может потребоваться добавить скрипт в [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ)
+
+## Pornhub
 
 Статус: [✅] Работает
 
 Доступные (под)домены:
-1. [9gag.com](https://9gag.com)
 
-Доступные пути:
-1. /gag
+- `pornhub.com`
+- `[a-z]+.pornhub.com`
+
+Доступные (под)домены:
+
+- /view_video.php?viewkey=VIDEO_ID
+- /embed/VIDEO_ID
 
 Ограничения:
-1. Перевод в ленте не работает (Работает только в открытых видео)
 
-## Rutube
+- Недоступен перевод для PH Premium
 
-Статус: [✅] Работает
-
-Доступные (под)домены:
-1. [rutube.ru](https://rutube.ru)
-
-Доступные пути:
-1. /video
-2. /play/embed
-
-## Bilibili
+## Vk
 
 Статус: [✅] Работает
 
 Доступные (под)домены:
-1. [bilibili.com](https://bilibili.com)
 
-Доступные пути:
-1. /video
-2. /?bvid=VIDEO_ID (используется для встроенных видео)
-
-## Видео Mail.ru
-
-Статус: [❔] Возможно отключена поддержка со стороны Яндекса
+- `vk.com`
+- `vk.ru`
+- `www.vk.com`
+- `www.vk.ru`
+- `m.vk.com`
+- `m.vk.ru`
 
 Доступные (под)домены:
-1. [my.mail.ru](https://my.mail.ru)
 
-Доступные пути:
-1. /v/NICKNAME/video
-2. /mail/NICKNAME/video
-3. TODO: добавить https://my.mail.ru/video/embed/VIDEO_ID
+- /video-xxxxxxxxx_xxxxxxxxx
+- ?z=VIDEO_ID
+- /video_ext.php?oid=VIDEO_ID_PART_ONE&id=VIDEO_ID_PART_TWO
 
 ## Vimeo
 
 Статус: [✅] Работает
 
 Доступные (под)домены:
-1. [vimeo.com](https://vimeo.com)
 
-Доступные пути:
-1. /VIDEO_ID
-2. /CHANNEL_ID/VIDEO_ID
+- `player.vimeo.com`
+- `vimeo.com`
 
-Ограничения:
-1. Не доступен перевод для player.vimeo.com из-за строгого CSP
+Доступные (под)домены:
 
-## PornHub
+- /CHANNEL_ID/VIDEO_ID
+- /VIDEO_ID
+
+## Ok.ru
 
 Статус: [✅] Работает
 
 Доступные (под)домены:
-1. [pornhub.com](https://pornhub.com)
 
-Доступные пути:
-1. /view_video.php?viewkey=
-2. /embed
-
-Ограничения:
-1. Не доступен перевод для PH Premium
-
-## XVideos
-
-Статус: [⚠️] Требует дополнительных действий для работы в хромоподобных браузерах 
+- `ok.ru`
 
 Доступные (под)домены:
-1. [xvideos.com](https://xvideos.com)
 
-Доступные пути:
-1. /VIDEO_ID/VIDEO_NAME
+- /video/VIDEO_ID
+
+## 9GAG
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `9gag.com`
+
+Доступные (под)домены:
+
+- /gag/VIDEO_ID
 
 Ограничения:
-1. Для работы в хромоподобных браузерах может быть необходимо дополнительное **[расширение](https://chrome.google.com/webstore/detail/disable-content-security/ieelmcmcagommplceebfedjlakkhpden/related)**
+
+- Не работает перевод в ленте (Работает только в открытых видео)
+
+## Bitchute
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `(www.)?bitchute.com`
+
+Доступные (под)домены:
+
+- /video/VIDEO_ID
+- /embed/VIDEO_ID
+
+## Rutube
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `rutube.ru`
+
+Доступные (под)домены:
+
+- /video/VIDEO_ID
+- /?bvid=VIDEO_ID
+
+## Bilibili
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `www.bilibili.com`
+- `m.bilibili.com`
+- `player.bilibili.com`
+
+Доступные (под)домены:
+
+- /video/VIDEO_ID
+- /?bvid=VIDEO_ID
+
+## Twitter
+
+Статус: [⚠️] Работает с ограничениями
+
+Доступные (под)домены:
+
+- `twitter.com`
+
+Доступные (под)домены:
+
+- /NAME/status/VIDEO_ID
+
+Ограничения:
+
+- Для работы необходимо добавить скрипт в [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ)
+- Не работает перевод в ленте (Работает только в открытых видео)
+
+## Mail.ru
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `my.mail.ru`
+
+Доступные (под)домены:
+
+- /v/NICKNAME/video/...
+- /mail/NICKNAME/video/...
+- video/embed/VIDEO_ID
 
 ## Coursera
 
 Статус: [✅] Работает
 
 Доступные (под)домены:
-1. [coursera.org](https://coursera.org)
 
-Доступные пути:
-1. /learn/NAME/lecture/XXXX
+- `coursera.org`
+
+Доступные (под)домены:
+
+- /learn/NAME/lecture/XXXX
 
 Ограничения:
-1. Для работы необходимо быть авторизованным в аккаунте Coursera.
-2. Если у курса нету субтитров на вашем языке, то перевод не будет выполнен.
+
+- Необходимо быть авторизованным на сайте
+- Если у видео нет субтитров на вашем языке, то перевод не будет выполнен
 
 ## Udemy
 
-Статус: [⚠️] Требует дополнительных действий для работы
+Статус: [⚠️] Работает с ограничениями
 
 Доступные (под)домены:
-1. [udemy.com](https://www.udemy.com)
 
-Доступные пути:
-1. /course/NAME/learn/lecture/XXXX
-
-Ограничения:
-1. Для работы [необходимо установить Access Token](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-Where-to-get-Udemy-Access-Token%3F).
-2. Для работы необходимо быть авторизованным в Udemy аккаунте.
-3. Если у курса нету субтитров на вашем языке, то перевод не будет выполнен.
-
-## FaceBook
-
-Статус: [⚠️] Требует дополнительных действий для работы
+- `udemy.com`
 
 Доступные (под)домены:
-1. [facebook.com](https://www.facebook.com)
 
-Доступные пути:
-1. /*/videos/*
-1. /*/reel/*
+- /course/NAME/learn/lecture/LECTURE_ID
 
 Ограничения:
-1. Для работы необходимо полностью отключить CSP для Facebook. Можно использовать как сторонние расширения, которые позволяют отключить CSP для конкретного сайта, так и использовать вырезание CSP с помощью Tampermonkey
 
-## TikTok
+- Для работы необходимо [установить Access Token](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-Where-to-get-Udemy-Access-Token%3F)
+- Необходимо быть авторизованным на сайте
+- Если у видео нет субтитров на вашем языке, то перевод не будет выполнен
+
+## Invidious
 
 Статус: [✅] Работает
 
 Доступные (под)домены:
-1. [tiktok.com](https://tiktok.com)
 
-Доступные пути:
-1. /@НИК/video/АЙДИ_ВИДЕО
+- `invidious.snopyta.org`
+- `yewtu.be`
+- `invidious.kavin.rocks`
+- `vid.puffyan.us`
+- `invidious.namazso.eu`
+- `inv.riverside.rocks`
+- `yt.artemislena.eu`
+- `invidious.flokinet.to`
+- `invidious.esmailelbob.xyz`
+- `y.com.sb`
+- `invidious.nerdvpn.de`
+- `inv.vern.cc`
+- `invidious.slipfox.xyz`
+- `invidio.xamh.de`
+- `invidious.dhusch.de`
+
+Доступные (под)домены:
+
+- /watch
+- /embed
+- /shorts
+- /live
+- ?v=VIDEO_ID
 
 Ограничения:
-1. Перевод в ленте не работает (Работает только в открытых видео)
+
+- Не работает в предпросмотре видео
+
+## Piped
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `piped.video`
+- `piped.tokhmi.xyz`
+- `piped.moomoo.me`
+- `piped.syncpundit.io`
+- `piped.mha.fi`
+- `watch.whatever.social`
+- `piped.garudalinux.org`
+- `efy.piped.pages.dev`
+- `watch.leptons.xyz`
+- `piped.lunar.icu`
+- `yt.dc09.ru`
+- `piped.mint.lgbt`
+- `il.ax`
+- `piped.privacy.com.de`
+- `piped.esmailelbob.xyz`
+- `piped.projectsegfau.lt`
+- `piped.in.projectsegfau.lt`
+- `piped.us.projectsegfau.lt`
+- `piped.privacydev.net`
+- `piped.palveluntarjoaja.eu`
+- `piped.smnz.de`
+- `piped.adminforge.de`
+- `piped.qdi.fi`
+- `piped.hostux.net`
+- `piped.chauvet.pro`
+- `piped.jotoma.de`
+- `piped.pfcd.me`
+- `piped.frontendfriendly.xyz`
+
+Доступные (под)домены:
+
+- /watch
+- /embed
+- /shorts
+- /live
+- ?v=VIDEO_ID
+
+Ограничения:
+
+- Не работает в предпросмотре видео
 
 ## Rumble
 
 Статус: [✅] Работает
 
 Доступные (под)домены:
-1. [rumble.com](https://rumble.com)
 
-Доступные пути:
-1. *
+- `rumble.com`
+
+Доступные (под)домены:
+
+- /VIDEO_NAME
 
 Ограничения:
-1. Перевод стримов не работает
 
-## EPorner
+- Не доступен перевод прямых трансляций
+
+## Eporner
 
 Статус: [✅] Работает
 
 Доступные (под)домены:
-1. [eporner.com](https://www.eporner.com)
 
-Доступные пути:
-1. *
+- `(www.)?eporner.com`
+
+Доступные (под)домены:
+
+- /video-VIDEO_ID/NAME
 
 ## Peertube
 
 Статус: [✅] Работает
 
 Доступные (под)домены:
-1. [tube.shanti.cafe](https://tube.shanti.cafe)
-2. и некоторые другие (можете добавить свои инстансы)
 
-Доступные пути:
-1. *
+- `peertube.1312.media`
+- `tube.shanti.cafe`
+- `bee-tube.fr`
+- `video.sadmin.io`
+- `dalek.zone`
+- `review.peertube.biz`
+- `peervideo.club`
+- `tube.la-dina.net`
+- `peertube.tmp.rcp.tf`
+- `peertube.su`
+
+Доступные (под)домены:
+
+- /w/VIDEO_ID
 
 Ограничения:
-1. Не получится добавить некоторые измененные инстансы, например, libre.video.
+
+- некоторые измененные инстансы не поддерживаются
 
 ## Dailymotion
 
-Статус: [⚠️] Работает с ограничениями
+Статус: [✅] Работает
 
 Доступные (под)домены:
-1. [geo.dailymotion.com](https://geo.dailymotion.com) (встраиваемый плеер, на www.dailymotion.com работает)
 
-Доступные пути:
-1. *
+- `geo.dailymotion.com (встраиваемый плеер, на www.dailymotion.com работает)`
 
-Ограничения:
-1. Перед выполнением перевода видео перезагрузите страницу, иначе вы рискуете перевести одно из старых просмотренных вами видео. Я не нашел способа как это исправить.
+Доступные (под)домены:
+
+- /video/VIDEO_ID
 
 ## Trovo
 
 Статус: [✅] Работает
 
 Доступные (под)домены:
-1. [trovo.live](https://trovo.live) 
 
-Доступные пути:
-1. /s/NICK/VIDEO_ID
-
-Ограничения:
-1. Перевод стримов не работает
-
-## Yandex Disk
-
-Статус: [⚠️] Требует дополнительных действий для работы
+- `trovo.live`
 
 Доступные (под)домены:
-1. [disk.yandex.ru](https://disk.yandex.ru) 
 
-Доступные пути:
-1. /i/FILE_ID
+- /s/NICK/VIDEO_ID
 
 Ограничения:
-1. Для работы необходимо изменить опцию "Добавить TM в политику безопасности CSP" на "Да" (Tampermonkey -> Настройки -> Режим конфигурации: "Опытный" -> Добавить TM в политику безопасности CSP: "Да")
-2. Работает только с публичными ссылками
+
+- Не доступен перевод прямых трансляций
+
+## Yandexdisk
+
+Статус: [⚠️] Работает с ограничениями
+
+Доступные (под)домены:
+
+- `disk.yandex.ru`
+
+Доступные (под)домены:
+
+- /i/FILE_ID
+
+Ограничения:
+
+- Для работы необходимо добавить скрипт в [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ)
+- Работает только с публичными ссылками
 
 ## Coursehunter
 
 Статус: [✅] Работает
 
 Доступные (под)домены:
-1. [coursehunter.net](https://coursehunter.net/) 
 
-Доступные пути:
-1. /course/COURSE_ID
+- `coursehunter.net`
 
-## Alternative TikTok Frontends
+Доступные (под)домены:
 
-### ProxiTok
+- /course/COURSE_ID
+
+## Googledrive
 
 Статус: [✅] Работает
 
 Доступные (под)домены:
-1. [proxitok.pabloferreiro.es](https://proxitok.pabloferreiro.es)
-2. и некоторые другие (можете добавить свои инстансы)
 
-Доступные пути:
-1. /@НИК/video/АЙДИ_ВИДЕО
-
-Ограничения:
-1. Перевод в ленте не работает (Работает только в открытых видео)
-
-## Alternative YouTube Frontends
-
-### Piped
-Статус: [⚠️] Требует дополнительных действий для работы в хромоподобных браузерах 
+- `youtube.googleapis.com`
 
 Доступные (под)домены:
-1. [piped.video](https://piped.video)
-2. и некоторые другие (можете добавить свои инстансы)
 
-Доступные пути:
-1. /watch
-2. /embed
-3. /?v=VIDEO_ID
+- /file/d/FILE_ID
 
 Ограничения:
-1. Для работы в хромоподобных браузерах может быть необходимо дополнительное **[расширение](https://chrome.google.com/webstore/detail/disable-content-security/ieelmcmcagommplceebfedjlakkhpden/related)**
 
-### Invidious
-Статус: [⚠️] Требует дополнительных действий для работы в хромоподобных браузерах
+- Работает только с публичными ссылками
+
+## Bannedvideo
+
+Статус: [✅] Работает
 
 Доступные (под)домены:
-1. [inv.vern.cc](https://inv.vern.cc)
-2. и некоторые другие (можете добавить свои инстансы)
 
-Доступные пути:
-1. /watch
-2. /embed
-3. /?v=VIDEO_ID
+- `(www.)?banned.video`
+
+Доступные (под)домены:
+
+- /watch?id=VIDEO_ID
+
+## Facebook
+
+Статус: [⚠️] Работает с ограничениями
+
+Доступные (под)домены:
+
+- `facebook.com`
+
+Доступные (под)домены:
+
+- /reel/VIDEO_ID
+- /videos/VIDEO_ID
 
 Ограничения:
-1. Для работы в хромоподобных браузерах может быть необходимо дополнительное **[расширение](https://chrome.google.com/webstore/detail/disable-content-security/ieelmcmcagommplceebfedjlakkhpden/related)**
+
+- Для работы необходимо добавить скрипт в [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ)
+
+## Weverse
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `weverse.io`
+
+Доступные (под)домены:
+
+- /CHANNEL_NAME/media/VIDEO_ID
+- /CHANNEL_NAME/live/VIDEO_ID
+
+Ограничения:
+
+- Не доступен перевод прямых трансляций
+
+## Newgrounds
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `www.newgrounds.com`
+
+Доступные (под)домены:
+
+- /XXX/view/XXX
+
+## Egghead
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `egghead.io`
+
+Доступные (под)домены:
+
+- /lessons/LESSON_NAME
+
+## Youku
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `v.youku.com`
+
+Доступные (под)домены:
+
+- /v_show/VIDEO_ID
+
+## Directlink
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `any`
+
+Доступные (под)домены:
+
+- /\*.mp4
+
+Ограничения:
+
+- Нельзя переводить локальные видео
