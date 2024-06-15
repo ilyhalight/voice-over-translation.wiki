@@ -1,367 +1,590 @@
-On this page you can see a list of supported sites and their limitations.
-
-## YouTube
-It is the main supported website and has some additional features of its own.
+## Youtube
 
 Status: [✅] Working
 
 Available (sub)domains:
-1. [www.youtube.com](https://www.youtube.com)
-2. [m.youtube.com](https://m.youtube.com)
-3. [www.youtube-nocookie.com](https://www.youtube-nocookie.com)
-4. [www.youtubekids.com](https://www.youtubekids.com)
 
-Available paths:
-1. /watch
-2. /embed
-3. /?v=VIDEO_ID
+- (www.)?youtube.com
+- (www.)?youtube-nocookie.com
+- (www.)?youtubekids.com
+- m.youtube.com
 
-Additional functions:
-1. Sync the video volume with the translation volume
-2. Prohibition of video translation from the native language
+Available (sub)domains:
+
+- /watch
+- /embed
+- /shorts
+- /live
+- ?v=VIDEO_ID
 
 Limitations:
-1. Shorts are not supported (/shorts)
-2. Does not work in video preview
+
+- Doesn't work in the video preview
+
+## Tiktok
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- (www.)?tiktok.com
+
+Available (sub)domains:
+
+- /@NICKNAME/video/VIDEO_ID
+
+Limitations:
+
+- The translation in the feed doesn't work (It only works in open videos)
+
+## Proxitok
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- proxitok.pabloferreiro.es
+- proxitok.pussthecat.org
+- tok.habedieeh.re
+- proxitok.esmailelbob.xyz
+- proxitok.privacydev.net
+- tok.artemislena.eu
+- tok.adminforge.de
+- tik.hostux.net
+- tt.vern.cc
+- cringe.whatever.social
+- proxitok.lunar.icu
+- proxitok.privacy.com.de
+
+Available (sub)domains:
+
+- /@NICKNAME/video/VIDEO_ID
 
 ## Twitch
 
 Status: [✅] Working
 
 Available (sub)domains:
-1. [www.twitch.tv](https://www.twitch.tv)
-2. [m.twitch.tv](https://m.twitch.tv)
-3. [player.twitch.tv](https://player.twitch.tv)
-4. [clips.twitch.tv](https://clips.twitch.tv)
 
-Available paths:
-1. /videos
-2. /embed
-3. /NICKNAME/clip
-4. /?video=VIDEO_ID (used only for player.twitch.tv)
-
-## VK
-
-Status: [✅] Working
+- m.twitch.tv
+- www.twitch.tv
+- clips.twitch.tv
+- player.twitch.tv
 
 Available (sub)domains:
-1. [vk.ru](https://vk.ru)
-2. [vk.com](https://vk.com)
-3. [m.vk.com](https://m.vk.com)
 
-Available paths:
-1. /video-xxxxxxxxx_xxxxxxxxx
-2. /?z=VIDEO_ID
-3. /video_ext.php?oid=VIDEO_ID_PART_ONE&id=VIDEO_ID_PART_TWO (used for embedded videos)
+- /videos
+- /embed
+- /NICKNAME/clip
+- ?v=VIDEO_ID (player.twitch.tv)
 
 Limitations:
-1. When switching to the next video, you may need to double-click on the button
-2. Translation of videos embedded in conversations, feed or profile/group wall is not available
-3. Translation is not available on the mobile version of the site (you need to use the PC mode)
-4. VK Clips translation is unavailable
 
-## OK
+- Translation of live broadcasts is not available
+
+## Xvideos
 
 Status: [✅] Working
 
 Available (sub)domains:
-1. [ok.ru](https://ok.ru)
 
-Available paths:
-1. /video/VIDEO_ID
-
-## Twitter
-
-Status: [⚠️] Requires additional actions to work 
+- www.xvideos.com
 
 Available (sub)domains:
-1. [twitter.com](https://twitter.com)
 
-Available paths:
-1. /status
+- /VIDEO_ID/VIDEO_NAME
 
 Limitations:
-1. To work, you need to completely disable CSP for Twitter. You can use both third-party extensions that allow you to disable CSP for a specific site, or use cutting CSP using Tampermonkey.
-2. Translation in the feed and comments doesn't work (Works only in open videos)
 
-## 9GAG
+- To work, you may need to add a script to the [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ)
+
+## Pornhub
 
 Status: [✅] Working
 
 Available (sub)domains:
-1. [9gag.com](https://9gag.com)
 
-Available paths:
-1. /gag
+- pornhub.com
+- [a-z]+.pornhub.com
+
+Available (sub)domains:
+
+- /view_video.php?viewkey=VIDEO_ID
+- /embed/VIDEO_ID
 
 Limitations:
-1. The translation in the feed does not work (Works only in open videos)
 
-## Rutube
+- Translation is not available for PH Premium
 
-Status: [✅] Working
-
-Available (sub)domains:
-1. [rutube.ru](https://rutube.ru)
-
-Available paths:
-1. /video
-2. /play/embed
-
-## Bilibili
+## Vk
 
 Status: [✅] Working
 
 Available (sub)domains:
-1. [bilibili.com](https://bilibili.com)
 
-Available paths:
-1. /video
-2. /?bvid=VIDEO_ID (used for embedded videos)
-
-## Video Mail.ru
-
-Status: [✅] Working
+- vk.com
+- vk.ru
+- www.vk.com
+- www.vk.ru
+- m.vk.com
+- m.vk.ru
 
 Available (sub)domains:
-1. [my.mail.ru](https://my.mail.ru)
 
-Available paths:
-1. /v/NICKNAME/video
-2. /mail/NICKNAME/video
-3. TODO: add https://my.mail.ru/video/embed/VIDEO_ID
+- /video-xxxxxxxxx_xxxxxxxxx
+- ?z=VIDEO_ID
+- /video_ext.php?oid=VIDEO_ID_PART_ONE&id=VIDEO_ID_PART_TWO
 
 ## Vimeo
 
 Status: [✅] Working
 
 Available (sub)domains:
-1. [vimeo.com](https://vimeo.com)
 
-Available paths:
-1. /VIDEO_ID
-2. /CHANNEL_ID/VIDEO_ID
+- player.vimeo.com
+- vimeo.com
 
-Limitations:
-1. Translation is not available for player.vimeo.com due to strict CSP
+Available (sub)domains:
 
-## PornHub
+- /CHANNEL_ID/VIDEO_ID
+- /VIDEO_ID
+
+## Ok.ru
 
 Status: [✅] Working
 
 Available (sub)domains:
-1. [pornhub.com](https://pornhub.com)
 
-Available paths:
-1. /view_video.php?viewkey=
-2. /embed
-
-Limitations:
-1. Translation is not available for PH Premium
-
-## XVideos
-
-Status: [⚠️] Requires additional actions to work in chrome-like browsers
+- ok.ru
 
 Available (sub)domains:
-1. [xvideos.com](https://xvideos.com)
 
-Available paths:
-1. /VIDEO_ID/VIDEO_NAME
+- /video/VIDEO_ID
+
+## 9GAG
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- 9gag.com
+
+Available (sub)domains:
+
+- /gag/VIDEO_ID
 
 Limitations:
-1. To work in chrome-like browsers, you may need an additional **[extension](https://chrome.google.com/webstore/detail/disable-content-security/ieelmcmcagommplceebfedjlakkhpden/related)**
+
+- The translation in the feed doesn't work (It only works in open videos)
+
+## Bitchute
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- (www.)?bitchute.com
+
+Available (sub)domains:
+
+- /video/VIDEO_ID
+- /embed/VIDEO_ID
+
+## Rutube
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- rutube.ru
+
+Available (sub)domains:
+
+- /video/VIDEO_ID
+- /?bvid=VIDEO_ID
+
+## Bilibili
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- www.bilibili.com
+- m.bilibili.com
+- player.bilibili.com
+
+Available (sub)domains:
+
+- /video/VIDEO_ID
+- /?bvid=VIDEO_ID
+
+## Twitter
+
+Status: [⚠️] Works with limitations
+
+Available (sub)domains:
+
+- twitter.com
+
+Available (sub)domains:
+
+- /NAME/status/VIDEO_ID
+
+Limitations:
+
+- To work, you need to add a script to the [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ)
+- The translation in the feed doesn't work (It only works in open videos)
+
+## Mail.ru
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- my.mail.ru
+
+Available (sub)domains:
+
+- /v/NICKNAME/video/...
+- /mail/NICKNAME/video/...
+- video/embed/VIDEO_ID
 
 ## Coursera
 
 Status: [✅] Working
 
 Available (sub)domains:
-1. [coursera.org](https://coursera.org)
 
-Available paths:
-1. /learn/NAME/lecture/XXXX
+- coursera.org
+
+Available (sub)domains:
+
+- /learn/NAME/lecture/XXXX
 
 Limitations:
-1. To work, you need to be logged in to your Coursera account.
-2. If the course does not have subtitles in your language, the translation will not be performed.
+
+- You must be logged in to the site
+- If the video doesn't have subtitles in your language, then the translation will not be performed
 
 ## Udemy
 
-Status: [⚠️] Requires additional actions to work
+Status: [⚠️] Works with limitations
 
 Available (sub)domains:
-1. [udemy.com](https://www.udemy.com)
 
-Available paths:
-1. /course/NAME/learn/lecture/XXXX
-
-Limitations:
-1. To work, [you need to set Access Token](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-Where-to-get-Udemy-Access-Token%3F).
-2. To work, you need to be logged into a Udemy account.
-3. If the course does not have subtitles in your language, the translation will not be performed.
-
-## FaceBook
-
-Status: [⚠️] Requires additional actions to work
+- udemy.com
 
 Available (sub)domains:
-1. [facebook.com](https://www.facebook.com)
 
-Available paths:
-1. /*/videos/*
-1. /*/reel/*
+- /course/NAME/learn/lecture/LECTURE_ID
 
 Limitations:
-1. To work, you need to completely disable CSP for Facebook. You can use both third-party extensions that allow you to disable CSP for a specific site, or use cutting CSP using Tampermonkey.
 
-## TikTok
+- To work, you need to [set an Access Token](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-Where-to-get-Udemy-Access-Token%3F)
+- You must be logged in to the site
+- If the video doesn't have subtitles in your language, then the translation will not be performed
+
+## Invidious
 
 Status: [✅] Working
 
 Available (sub)domains:
-1. [tiktok.com](https://tiktok.com)
 
-Available paths:
-1. /@NICK/video/VIDEO_ID
+- invidious.snopyta.org
+- yewtu.be
+- invidious.kavin.rocks
+- vid.puffyan.us
+- invidious.namazso.eu
+- inv.riverside.rocks
+- yt.artemislena.eu
+- invidious.flokinet.to
+- invidious.esmailelbob.xyz
+- y.com.sb
+- invidious.nerdvpn.de
+- inv.vern.cc
+- invidious.slipfox.xyz
+- invidio.xamh.de
+- invidious.dhusch.de
+
+Available (sub)domains:
+
+- /watch
+- /embed
+- /shorts
+- /live
+- ?v=VIDEO_ID
 
 Limitations:
-1. Translation in the feed does not work (Works only in open videos)
+
+- Doesn't work in the video preview
+
+## Piped
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- piped.video
+- piped.tokhmi.xyz
+- piped.moomoo.me
+- piped.syncpundit.io
+- piped.mha.fi
+- watch.whatever.social
+- piped.garudalinux.org
+- efy.piped.pages.dev
+- watch.leptons.xyz
+- piped.lunar.icu
+- yt.dc09.ru
+- piped.mint.lgbt
+- il.ax
+- piped.privacy.com.de
+- piped.esmailelbob.xyz
+- piped.projectsegfau.lt
+- piped.in.projectsegfau.lt
+- piped.us.projectsegfau.lt
+- piped.privacydev.net
+- piped.palveluntarjoaja.eu
+- piped.smnz.de
+- piped.adminforge.de
+- piped.qdi.fi
+- piped.hostux.net
+- piped.chauvet.pro
+- piped.jotoma.de
+- piped.pfcd.me
+- piped.frontendfriendly.xyz
+
+Available (sub)domains:
+
+- /watch
+- /embed
+- /shorts
+- /live
+- ?v=VIDEO_ID
+
+Limitations:
+
+- Doesn't work in the video preview
 
 ## Rumble
 
 Status: [✅] Working
 
 Available (sub)domains:
-1. [rumble.com](https://rumble.com)
 
-Available paths:
-1. *
+- rumble.com
+
+Available (sub)domains:
+
+- /VIDEO_NAME
 
 Limitations:
-1. Stream translation doesn't work
 
-## EPorner
+- Translation of live broadcasts is not available
+
+## Eporner
 
 Status: [✅] Working
 
 Available (sub)domains:
-1. [eporner.com](https://www.eporner.com)
 
-Available paths:
-1. *
+- (www.)?eporner.com
+
+Available (sub)domains:
+
+- /video-VIDEO_ID/NAME
 
 ## Peertube
 
 Status: [✅] Working
 
 Available (sub)domains:
-1. [tube.shanti.cafe](https://tube.shanti.cafe)
-2. and some others (you can add your own instances)
 
-Available paths:
-1. *
+- peertube.1312.media
+- tube.shanti.cafe
+- bee-tube.fr
+- video.sadmin.io
+- dalek.zone
+- review.peertube.biz
+- peervideo.club
+- tube.la-dina.net
+- peertube.tmp.rcp.tf
+- peertube.su
+
+Available (sub)domains:
+
+- /w/VIDEO_ID
 
 Limitations:
-1. You will not be able to add some modified instances, for example, libre.video.
+
+- Some modified instances aren't supported
 
 ## Dailymotion
 
-Status: [⚠️] Works with limitations
+Status: [✅] Working
 
 Available (sub)domains:
-1. [geo.dailymotion.com](https://geo.dailymotion.com) (embedded player, on www.dailymotion.com It works)
 
-Available paths:
-1. *
+- geo.dailymotion.com (embedded player, on www.dailymotion.com it works)
 
-Limitations:
-1. Reload the page before translating the video, otherwise you risk translating one of the old videos you watched. I haven't found a way to fix it.
+Available (sub)domains:
+
+- /video/VIDEO_ID
 
 ## Trovo
 
 Status: [✅] Working
 
 Available (sub)domains:
-1. [trovo.live](https://trovo.live) 
 
-Available paths:
-1. /s/NICK/VIDEO_ID
+- trovo.live
+
+Available (sub)domains:
+
+- /s/NICK/VIDEO_ID
 
 Limitations:
-1. Stream translation doesn't work
 
-## Yandex Disk
+- Translation of live broadcasts is not available
+
+## Yandexdisk
 
 Status: [⚠️] Works with limitations
 
 Available (sub)domains:
-1. [disk.yandex.ru](https://disk.yandex.ru) 
 
-Available paths:
-1. /i/FILE_ID
+- disk.yandex.ru
+
+Available (sub)domains:
+
+- /i/FILE_ID
 
 Limitations:
-1. To work, you need to change the option "Add TM to CSP security policy" to "Yes" (Tampermonkey -> Settings -> Configuration mode: "Experienced" -> Add TM to CSP Security Policy: "Yes")
-2. It only works with public links
+
+- To work, you need to add a script to the [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ)
+- It only works with public links
 
 ## Coursehunter
 
 Status: [✅] Working
 
 Available (sub)domains:
-1. [coursehunter.net](https://coursehunter.net/) 
 
-Available paths:
-1. /course/COURSE_ID
+- coursehunter.net
 
-## Alternative TikTok Frontends
+Available (sub)domains:
 
-### ProxiTok
+- /course/COURSE_ID
+
+## Googledrive
 
 Status: [✅] Working
 
 Available (sub)domains:
-1. [proxitok.pabloferreiro.es](https://proxitok.pabloferreiro.es)
-2. and some others (you can add your own instances)
 
-Available paths:
-1. /@NICK/video/VIDEO_ID
-
-Limitations:
-1. Translation in the feed does not work (Works only in open videos)
-
-
-## Alternative YouTube Frontends
-
-### Piped
-
-Status: [⚠️] Requires additional actions to work in chrome-like browsers
+- youtube.googleapis.com
 
 Available (sub)domains:
-1. [piped.video](https://piped.video)
-2. and some others (you can add your own instances)
 
-Available paths:
-1. /watch
-2. /embed
-3. /?v=VIDEO_ID
+- /file/d/FILE_ID
 
 Limitations:
-1. To work in chrome-like browsers, you may need an additional **[extension](https://chrome.google.com/webstore/detail/disable-content-security/ieelmcmcagommplceebfedjlakkhpden/related)**
 
-### Invidious
+- It only works with public links
 
-Status: [⚠️] Requires additional actions to work in chrome-like browsers
+## Bannedvideo
+
+Status: [✅] Working
 
 Available (sub)domains:
-1. [inv.vern.cc](https://inv.vern.cc)
-2. and some others (you can add your own instances)
 
-Available paths:
-1. /watch
-2. /embed
-3. /?v=VIDEO_ID
+- (www.)?banned.video
+
+Available (sub)domains:
+
+- /watch?id=VIDEO_ID
+
+## Facebook
+
+Status: [⚠️] Works with limitations
+
+Available (sub)domains:
+
+- facebook.com
+
+Available (sub)domains:
+
+- /reel/VIDEO_ID
+- /videos/VIDEO_ID
 
 Limitations:
-1. To work in chrome-like browsers, you may need an additional **[extension](https://chrome.google.com/webstore/detail/disable-content-security/ieelmcmcagommplceebfedjlakkhpden/related)**
+
+- To work, you need to add a script to the [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ)
+
+## Weverse
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- weverse.io
+
+Available (sub)domains:
+
+- /CHANNEL_NAME/media/VIDEO_ID
+- /CHANNEL_NAME/live/VIDEO_ID
+
+Limitations:
+
+- Translation of live broadcasts is not available
+
+## Newgrounds
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- www.newgrounds.com
+
+Available (sub)domains:
+
+- /XXX/view/XXX
+
+## Egghead
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- egghead.io
+
+Available (sub)domains:
+
+- /lessons/LESSON_NAME
+
+## Youku
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- v.youku.com
+
+Available (sub)domains:
+
+- /v_show/VIDEO_ID
+
+## Directlink
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- any
+
+Available (sub)domains:
+
+- /\*.mp4
+
+Limitations:
+
+- Local videos cannot be translated
