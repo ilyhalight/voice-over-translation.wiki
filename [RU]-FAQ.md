@@ -49,6 +49,116 @@
 
 Для этого создана специальная консольная утилита [VOT-CLI](https://github.com/FOSWLY/vot-cli)
 
+## Как использовать расширение с [User JS and CSS](https://tenrabbits.github.io/user-js-css-docs/ru/)?
+
+1. Установите расширение [User JS and CSS](https://tenrabbits.github.io/user-js-css-docs/ru/)
+
+<details>
+ <summary>Установка</summary>
+ 
+![изображение](https://github.com/user-attachments/assets/b2a2214b-e6c1-4c54-aa34-1b67ee163c50)
+![изображение](https://github.com/user-attachments/assets/f4b15f47-2c47-4fab-93eb-dda826940f2c)
+
+</details>
+
+2. Скопируйте весь код из [vot-cloudflare.user.js](https://github.com/ilyhalight/voice-over-translation/blob/master/dist/vot-cloudflare.user.js)
+
+<details>
+ <summary>Правильное копирование кода</summary>
+ 
+![изображение](https://github.com/user-attachments/assets/16f95b45-194d-4df8-8914-fdec3da66ddf)
+
+</details>
+
+3. Создайте новое правило и вставьте скопированный код
+
+<details>
+ <summary>Создание нового правила</summary>
+ 
+![изображение](https://github.com/user-attachments/assets/cabb08c1-e26e-40c3-a2cf-3a42522dfb3d)
+
+3.1. Нажимаем создать новое правило
+
+3.2. Пишем название правила - `VOT Cloudflare`
+
+3.3. Задаем URL паттерн по которому будет работать правило. На скриншоте используется паттерн `https://*/*` для работы на всех сайтах, если вам это не подходит, вы можете вручную указать все нужные сайты через запятую из строчек начинающихся на `// @match`, например: `*://*.youtube.com/*, *://*.youtube-nocookie.com/*`
+
+<details>
+ <summary>Пример строки начинающейся с "// @match"</summary>
+ 
+![изображение](https://github.com/user-attachments/assets/1f3168e6-9f78-43ad-a2cf-6d1919150c63)
+
+</details>
+
+3.4. Вставляем скопированный код
+
+3.5. Нажимаем "Сохранить" справа сверху
+
+</details>
+
+4. Создайте внешние модули для всех скриптов начинающихся с `// @require`. Не забудьте добавить полифил для GM_info.
+
+<details>
+ <summary>Создание внешних модулей</summary>
+
+<details>
+ <summary>Пример строки начинающейся с "// @require"</summary>
+ 
+Здесь,
+
+Выделенный фрагмент - ссылка на библиотеку.
+
+Название библиотеки - Protobuf min.
+
+![изображение](https://github.com/user-attachments/assets/7ec8accb-4820-4d86-87e3-b48214cf3e40)
+
+</details>
+ 
+![изображение](https://github.com/user-attachments/assets/72b14807-151a-4a00-8aff-31414fc81e4f)
+
+4.1. Нажимаем слева на вкладку "Внешние модули"
+
+4.2. Нажимаем на кнопку "Добавить новый"
+
+4.3. Вводим название библиотеки (обычно понятно по названию файла в конце ссылки) и саму ссылку на библиотеку
+
+4.4. Нажимаем на кнопку "Добавить"
+
+* Примечание: иногда добавление криво работает и дублирует уже существующий скрипт. Перезагрузка страницы поможет это исправить.
+
+Так необходимо проделать со всеми библиотеками из строчек начинающихся с `//@require`
+
+4.5. Не забудьте добавить библиотеку "GM_info Polyfill", иначе расширение работать не будет:
+
+```
+https://gist.githubusercontent.com/ilyhalight/94313e32c9e5efa791de82306c390d5f/raw/5d6b12792fdac55260afcaa393772b3103c4a500/gm-info-polyfill.js
+```
+
+<details>
+ <summary>Пример всех необходимых библиотек для версии расширения 1.5.3.1</summary>
+ 
+ | №  | Название             | Ссылка                                                               |
+ | -- | -------------------- | -------------------------------------------------------------------- |
+ | 1  | Protobuf Min         | `https://cdn.jsdelivr.net/npm/protobufjs/dist/light/protobuf.min.js` |
+ | 2  | HLS Light            | `https://cdn.jsdelivr.net/npm/hls.js/dist/hls.light.min.js`          |
+ | 3  | GM_addStyle polyfill | `https://gist.githubusercontent.com/ilyhalight/6eb5bb4dffc7ca9e3c57d6933e2452f3/raw/7ab38af2228d0bed13912e503bc8a9ee4b11828d/gm-addstyle-polyfill.js`                               |
+ | 4  | GM_info polyfill     | `https://gist.githubusercontent.com/ilyhalight/94313e32c9e5efa791de82306c390d5f/raw/5d6b12792fdac55260afcaa393772b3103c4a500/gm-info-polyfill.js`                                   |
+
+</details>
+
+</details>
+
+5. Включите добавленные модули для правила VOT
+
+<details>
+ <summary>Включение модулей</summary>
+ 
+![изображение](https://github.com/user-attachments/assets/07643b35-a0bb-40b4-aae0-259e405bd48e)
+
+6. Готово. При обновление скрипта вам потребуется обновить, только, код правила и перекачать внешние модули (кнопка "Скачать повторно" появляется при нажатие редактировать на нужном модуле).
+
+</details>
+
 ## Я хочу создать и использовать свой vot-worker, что мне делать?
 
 > [!TIP]
