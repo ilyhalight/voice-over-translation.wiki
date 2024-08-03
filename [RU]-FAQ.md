@@ -49,6 +49,58 @@
 
 Для этого создана специальная консольная утилита [VOT-CLI](https://github.com/FOSWLY/vot-cli)
 
+## Как использовать расширение с [FireMonkey](https://addons.mozilla.org/en-US/firefox/addon/firemonkey/)?
+
+1. Установите расширение [FireMonkey](https://addons.mozilla.org/en-US/firefox/addon/firemonkey/)
+
+<details>
+ <summary>Установка</summary>
+ 
+![изображение](https://github.com/user-attachments/assets/da745b2c-352f-48c1-8f4e-5f11c34620f5)
+
+</details>
+
+
+2. Скопируйте весь код из [vot.user.js](https://github.com/ilyhalight/voice-over-translation/blob/master/dist/vot.user.js)
+
+<details>
+ <summary>Правильное копирование кода</summary>
+ 
+![изображение](https://github.com/user-attachments/assets/86d51e56-b219-4e5a-b8f4-63906fc4f133)
+
+</details>
+
+3. Зайдите в настройки FireMonkey (нажмите по иконке расширения -> Опции)
+4. Перейдите во вкладку "Скрипты и стили" и добавьте новый скрипт
+
+<details>
+ <summary>Добавление скрипта</summary>
+ 
+![firefox_Ko9wwEyRuH](https://github.com/user-attachments/assets/5782bc8f-ba14-4a43-a6d5-65195811b525)
+
+4.1. Перейдите во вкладку "Скрипты и стили"
+
+4.2. Нажмите на кнопку создания нового скрипта
+
+4.3. Вставьте код скрипта
+
+</details>
+
+5. Добавьте правило `// @inject-into      page` перед строчкой начинающейся с `// @grant ...`
+
+<details>
+ <summary>Добавление правила</summary>
+ 
+![изображение](https://github.com/user-attachments/assets/0b931639-c992-4349-ad42-e580b39c2f7a)
+
+5.1. Найдите строчку начинающуюся с `// @grant ...`, в нашем примере это `// @grant          GM_addStyle`
+
+5.2. Добавьте правило `// @inject-into      page` перед найденной строкой
+
+</details>
+
+6. Сохраните скрипт с помощью сочетания "Ctrl + S" или используя кнопку "Сохранить"
+
 ## Как использовать расширение с [User JS and CSS](https://tenrabbits.github.io/user-js-css-docs/ru/)?
 
 1. Установите расширение [User JS and CSS](https://tenrabbits.github.io/user-js-css-docs/ru/)
