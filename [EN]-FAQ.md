@@ -49,6 +49,57 @@ You can write all your ideas about the extension in [Issues](https://github.com/
 
 A special console utility [VOT-CLI](https://github.com/FOSWLY/vot-cli) has been created for this purpose
 
+## How to use the extension with [FireMonkey](https://addons.mozilla.org/en-US/firefox/addon/firemonkey/)?
+
+1. Install the [FireMonkey](https://addons.mozilla.org/en-US/firefox/addon/firemonkey/) extension
+
+<details>
+ <summary>Installation</summary>
+ 
+![image](https://github.com/user-attachments/assets/da745b2c-352f-48c1-8f4e-5f11c34620f5)
+
+</details>
+
+2. Copy all the code from [vot.user.js](https://github.com/ilyhalight/voice-over-translation/blob/master/dist/vot.user.js)
+
+<details>
+ <summary>Correct code copying</summary>
+ 
+![image](https://github.com/user-attachments/assets/86d51e56-b219-4e5a-b8f4-63906fc4f133)
+
+</details>
+
+3. Go to the FireMonkey settings (click on the extension icon -> Options)
+4. Go to the "Scripts and Styles" tab and add a new script
+
+<details>
+ <summary>Adding a script</summary>
+ 
+![firefox_Ko9wwEyRuH](https://github.com/user-attachments/assets/5782bc8f-ba14-4a43-a6d5-65195811b525)
+
+4.1. Go to the "Scripts and Styles" tab
+
+4.2. Click on the button to create a new script
+
+4.3. Insert the script code
+
+</details>
+
+5. Add the rule `// @inject-into page` before the line starting with `// @grant ...`
+
+<details>
+ <summary>Adding a rule</summary>
+ 
+![image](https://github.com/user-attachments/assets/0b931639-c992-4349-ad42-e580b39c2f7a)
+
+5.1. Find the line starting with `// @grant ...`, in our example it is `// @grant GM_addStyle`
+
+5.2. Add the rule `// @inject-into page` before the found line
+
+</details>
+
+6. Save the script using the combination "Ctrl + S" or using the "Save" button
+
 ## How to use the extension with [User JS and CSS](https://tenrabbits.github.io/user-js-css-docs/)?
 
 1. Install the [User JS and CSS](https://tenrabbits.github.io/user-js-css-docs/) extension
