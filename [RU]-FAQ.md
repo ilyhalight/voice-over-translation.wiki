@@ -1,10 +1,3 @@
-## Что делать я установил расширение, но оно пишет "Не удалось запросить перевод видео"? Или зачем нужна cloudflare версия расширения?
-
-> [!TIP]
-> Данный ответ актуален для случаев, если вы пользователь VioletMonkey, FireMonkey, GreaseMonkey, AdGuard, OrangeMonkey, UserScripts и некоторых специфичных браузеров. Так же, это будет актуально для пользователей с заблокированными серверами Яндекса
-
-Для этого случая была создана [Cloudflare-версия расширения](https://raw.githubusercontent.com/ilyhalight/voice-over-translation/master/dist/vot-cloudflare.user.js). Благодаря ей все запросы проходят через специальный [vot-worker](https://github.com/FOSWLY/vot-worker).
-
 ## У меня не появилась кнопка расширения, что делать?
 
 1. Проверьте, что загрузчик (Tampermonkey и т.п.) и само расширение включены
@@ -26,9 +19,7 @@
 
     1.4. Перезагрузите страницу с видео 
 
-  2. Если у вас заблокированы сервера Яндекса, то установите [Cloudflare-версию расширения](https://raw.githubusercontent.com/ilyhalight/voice-over-translation/master/dist/vot-cloudflare.user.js) и включите проксирование аудио в настройках.
-
-  3. **[Проверьте](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-Supported-sites)**, что сайт, на котором вы выполняете перевод не требует дополнительных действий в виде полного отключения CSP.
+  2. **[Проверьте](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-Supported-sites)**, что сайт, на котором вы выполняете перевод не требует дополнительных действий в виде полного отключения CSP.
 
 ## Можно ли как-то переводить локальные видео?
 
@@ -113,7 +104,7 @@
 
 </details>
 
-2. Скопируйте весь код из [vot-cloudflare.user.js](https://github.com/ilyhalight/voice-over-translation/blob/master/dist/vot-cloudflare.user.js)
+2. Скопируйте весь код из [vot.user.js](https://github.com/ilyhalight/voice-over-translation/blob/master/dist/vot.user.js)
 
 <details>
  <summary>Правильное копирование кода</summary>
@@ -131,7 +122,7 @@
 
 3.1. Нажимаем создать новое правило
 
-3.2. Пишем название правила - `VOT Cloudflare`
+3.2. Пишем название правила - `VOT`
 
 3.3. Задаем URL паттерн по которому будет работать правило. На скриншоте используется паттерн `https://*/*` для работы на всех сайтах, если вам это не подходит, вы можете вручную указать все нужные сайты через запятую из строчек начинающихся на `// @match`, например: `*://*.youtube.com/*, *://*.youtube-nocookie.com/*`
 
@@ -212,9 +203,6 @@ https://gist.githubusercontent.com/ilyhalight/94313e32c9e5efa791de82306c390d5f/r
 </details>
 
 ## Я хочу создать и использовать свой vot-worker, что мне делать?
-
-> [!TIP]
-> Свой vot-worker может понадобиться только для [Cloudflare-версии расширения](https://raw.githubusercontent.com/ilyhalight/voice-over-translation/master/dist/vot-cloudflare.user.js)
 
 Для деплоя своего vot-worker рекомендуем ознакомиться с репозиторием [vot-worker](https://github.com/FOSWLY/vot-worker). Подробная инструкция описана в соответствующей папке внутри репозитория воркера.
 
