@@ -1,10 +1,3 @@
-## What should I do if I installed the extension, but it says "Failed to request video translation"? Or why do I need the cloudflare version of the extension?
-
-> [!TIP]
-> This answer is relevant if you are a user of Violetmonkey, FireMonkey, GreaseMonkey, AdGuard, OrangeMonkey, UserScripts and some specific browsers. It will also be relevant for users with blocked Yandex servers.
-
-A [Cloudflare version of the extension](https://raw.githubusercontent.com/ilyhalight/voice-over-translation/master/dist/vot-cloudflare.user.js) was created for this case. Thanks to her, all requests go through a special [vot-worker](https://github.com/FOSWLY/vot-worker).
-
 ## I don't have an extension button, what should I do?
 
 1. Check that the loader (Tampermonkey, etc.) and the extension itself are enabled
@@ -26,9 +19,7 @@ There may be several possible solutions to solve this problem:
 
     1.4. Reload the video page
 
-  2. If your Yandex servers are blocked, then install [Cloudflare version of the extension](https://raw.githubusercontent.com/ilyhalight/voice-over-translation/master/dist/vot-cloudflare.user.js) and enable audio proxying in the settings.
-
-  3. **[Check](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-Supported-sites)**, that the site where you are translating does not require additional actions in the form of a complete shutdown of CSP.
+  2. **[Check](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-Supported-sites)**, that the site where you are translating does not require additional actions in the form of a complete shutdown of CSP.
 
 ## Is there any way to translate local videos?
 
@@ -112,7 +103,7 @@ A special console utility [VOT-CLI](https://github.com/FOSWLY/vot-cli) has been 
 
 </details>
 
-2. Copy all the code from [vot-cloudflare.user.js](https://github.com/ilyhalight/voice-over-translation/blob/master/dist/vot-cloudflare.user.js)
+2. Copy all the code from [vot.user.js](https://github.com/ilyhalight/voice-over-translation/blob/master/dist/vot.user.js)
 
 <details>
  <summary>Correct code copying</summary>
@@ -130,7 +121,7 @@ A special console utility [VOT-CLI](https://github.com/FOSWLY/vot-cli) has been 
 
 3.1. Click create a new rule
 
-3.2. We write the name of the rule - `VOT Cloudflare`
+3.2. We write the name of the rule - `VOT`
 
 3.3. We set the URL pattern according to which the rule will work. The screenshot uses the `https://*/*` pattern to work on all sites, if this does not suit you, you can manually specify all the necessary sites separated by commas from lines starting with `// @match`, for example: `*://*.youtube.com /*, *://*.youtube-nocookie.com /*`
 
@@ -211,9 +202,6 @@ https://gist.githubusercontent.com/ilyhalight/94313e32c9e5efa791de82306c390d5f/r
 </details>
 
 ## I want to create and use my vot-worker, what should I do?
-
-> [!TIP]
-> You may only need your vot-worker for the [Cloudflare version of the extension](https://raw.githubusercontent.com/ilyhalight/voice-over-translation/master/dist/vot-cloudflare.user.js)
 
 To deploy your vot-worker, we recommend that you familiarize yourself with the [vot-worker](https://github.com/FOSWLY/vot-worker) repository. Detailed instructions are described in the corresponding folder inside the worker repository.
 
