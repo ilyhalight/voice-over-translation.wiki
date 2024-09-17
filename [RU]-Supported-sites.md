@@ -49,7 +49,7 @@
 Ограничения:
 
 - Не работает в предпросмотре видео
-- Для работы необходимо полностью удалить [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) со страницы
+- Для гарантированной работы скрипта необходимо [включить настройку "Обход Media CSP"](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) в расширение или удалить CSP другим способом
 
 ## Piped
 
@@ -97,7 +97,8 @@
 Ограничения:
 
 - Не работает в предпросмотре видео
-- Для работы необходимо полностью удалить [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) со страницы
+- Для гарантированной работы скрипта необходимо [включить настройку "Обход Media CSP"](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) в расширение или удалить CSP другим способом
+- Для гарантированной работы скрипта необходимо [включить настройку "Обход Media CSP"](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) в расширение или удалить CSP другим способом
 
 ## Poketube
 
@@ -235,7 +236,7 @@
 
 Ограничения:
 
-- Для работы может потребоваться добавить скрипт в [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ)
+- Для гарантированной работы скрипта необходимо [включить настройку "Обход Media CSP"](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) в расширение или удалить CSP другим способом
 
 ## Pornhub
 
@@ -257,7 +258,7 @@
 
 ## Twitter
 
-Статус: [⚠️] Работает с ограничениями
+Статус: [✅] Работает
 
 Доступные (под)домены:
 
@@ -270,8 +271,8 @@
 
 Ограничения:
 
-- Для работы необходимо добавить скрипт в [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ)
 - Не работает перевод в ленте (Работает только в открытых видео)
+- Для гарантированной работы скрипта необходимо [включить настройку "Обход Media CSP"](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) в расширение или удалить CSP другим способом
 
 ## Rumble
 
@@ -291,7 +292,7 @@
 
 ## Facebook
 
-Статус: [⚠️] Работает с ограничениями
+Статус: [✅] Работает
 
 Доступные (под)домены:
 
@@ -304,7 +305,7 @@
 
 Ограничения:
 
-- Для работы необходимо добавить скрипт в [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ)
+- Для гарантированной работы скрипта необходимо [включить настройку "Обход Media CSP"](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) в расширение или удалить CSP другим способом
 
 ## Rutube
 
@@ -354,39 +355,6 @@
 
 - /video/VIDEO_ID
 - /embed/VIDEO_ID
-
-## Coursera
-
-Статус: [✅] Работает
-
-Доступные (под)домены:
-
-- `coursera.org`
-
-Доступные пути:
-
-- /learn/NAME/lecture/XXXX
-
-Ограничения:
-
-- Необходимо быть авторизованным на сайте
-- Если у видео нет субтитров на вашем языке, то перевод не будет выполнен
-
-## Udemy
-
-Статус: [⚠️] Работает с ограничениями
-
-Доступные (под)домены:
-
-- `udemy.com`
-
-Доступные пути:
-
-- /course/NAME/learn/lecture/LECTURE_ID
-
-Ограничения:
-
-- Необходимо быть авторизованным на сайте
 
 ## Eporner
 
@@ -464,7 +432,7 @@
 
 ## Yandex Disk
 
-Статус: [⚠️] Работает с ограничениями
+Статус: [✅] Работает
 
 Доступные (под)домены:
 
@@ -476,20 +444,8 @@
 
 Ограничения:
 
-- Для работы необходимо добавить скрипт в [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ)
 - Работает только с публичными ссылками
-
-## Coursehunter
-
-Статус: [✅] Работает
-
-Доступные (под)домены:
-
-- `coursehunter.net`
-
-Доступные пути:
-
-- /course/COURSE_ID
+- Для гарантированной работы скрипта необходимо [включить настройку "Обход Media CSP"](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) в расширение или удалить CSP другим способом
 
 ## OK.ru
 
@@ -625,6 +581,9 @@
 
 Доступные (под)домены:
 
+- `reddit.com`
+- `www.reddit.com`
+- `new.reddit.com`
 - `old.reddit.com`
 
 Доступные пути:
@@ -634,7 +593,7 @@
 Ограничения:
 
 - Нет субтитров
-- Для работы необходимо полностью удалить [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) со страницы
+- Для гарантированной работы скрипта необходимо [включить настройку "Обход Media CSP"](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) в расширение или удалить CSP другим способом
 
 ## Kick
 
@@ -669,6 +628,7 @@
 Ограничения:
 
 - Нет субтитров
+- Для гарантированной работы скрипта необходимо [включить настройку "Обход Media CSP"](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) в расширение или удалить CSP другим способом
 
 ## Epicgames
 
@@ -701,6 +661,110 @@
 Ограничения:
 
 - Нет субтитров
+
+## Odysee
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `odysee.com`
+
+Доступные пути:
+
+- /@USERNAME/VIDEO_NAME
+
+## Coursehunter
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `coursehunter.net`
+
+Доступные пути:
+
+- /course/COURSE_ID
+
+## Udemy
+
+Статус: [⚠️] Работает с ограничениями
+
+Доступные (под)домены:
+
+- `udemy.com`
+
+Доступные пути:
+
+- /course/NAME/learn/lecture/LECTURE_ID
+
+Ограничения:
+
+- Необходимо быть авторизованным на сайте
+
+## Coursera
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `coursera.org`
+
+Доступные пути:
+
+- /learn/NAME/lecture/XXXX
+
+Ограничения:
+
+- Необходимо быть авторизованным на сайте
+- Если у видео нет субтитров на вашем языке, то перевод не будет выполнен
+
+## Sap
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `learning.sap.com`
+
+Доступные пути:
+
+- /courses/COURSE_NAME
+- /courses/COURSE_NAME/LECTURE_NAME
+
+Ограничения:
+
+- Для гарантированной работы скрипта необходимо [включить настройку "Обход Media CSP"](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) в расширение или удалить CSP другим способом
+
+## Watchpornto
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `watchporn.to`
+
+Доступные пути:
+
+- /video/VIDEO_ID/VIDEO_NAME
+- /embed/VIDEO_ID
+
+## Linkedin
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `.linkedin.com`
+- `www.linkedin.com`
+
+Доступные пути:
+
+- /learning/COURSE_NAME/LECTURE_NAME
+
+Ограничения:
+
+- Для гарантированной работы скрипта необходимо [включить настройку "Обход Media CSP"](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) в расширение или удалить CSP другим способом
 
 ## Direct link to MP4
 
