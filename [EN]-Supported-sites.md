@@ -765,7 +765,7 @@ Limitations:
 
 - To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
 
-## Direct link to MP4
+## Direct link to MP4/WEBM
 
 Status: [✅] Working
 
