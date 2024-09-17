@@ -5,21 +5,29 @@
 3. Check the console for errors
 4. Still not working? Create an [Issue](https://github.com/ilyhalight/voice-over-translation/issues) and describe in detail all the steps for playback, as well as do not forget to add console logs
 
-## When activating the translation, it says "The audio format is not supported" ("Формат аудио не поддерживается")
+## How do I enable "Media CSP Bypass"? Or what should I do if the video doesn't have voice acting?
 
 There may be several possible solutions to solve this problem:
 
-1. Enable the addition of extensions to the CSP policy via Tampermonkey
+1. Bypass via the built-in Media CSP bypass mechanism
 
-    1.1. Enable the "Advanced" configuration mode in Tampermonkey
+  1.1. Go to any website supported by the script
 
-    1.2. In the "Add TM to CSP" list, set the value to "Yes"
+  1.2. Go to the script menu and go to settings
 
-    1.3. Click on the "Save" button
+  1.3. Activate the "Bypass MediaCSP" function (if the function is not available, you may have disabled the Web Audio API)
 
-    1.4. Reload the video page
+2. Bypass through Tampermonkey
 
-  2. **[Check](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-Supported-sites)**, that the site where you are translating does not require additional actions in the form of a complete shutdown of CSP.
+  1.1. Enable the "Experienced" configuration mode in Tampermonkey
+
+  1.2. In the "Add TM to CSP Security Policy:" list, set the value to "Yes" (for some sites, you may need to set "Delete completely (unsafe)"
+
+  1.3. Click on the "Save" button
+
+  1.4. Reload the video page 
+
+3. Use third-party browser extensions that completely remove CSP from the page
 
 ## Is there any way to translate local videos?
 
