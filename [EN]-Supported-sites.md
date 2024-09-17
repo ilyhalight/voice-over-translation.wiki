@@ -49,7 +49,9 @@ Available paths:
 Limitations:
 
 - Doesn't work in the video preview
-- To work, you must completely remove [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) with pages
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
 
 ## Piped
 
@@ -97,7 +99,10 @@ Available paths:
 Limitations:
 
 - Doesn't work in the video preview
-- To work, you must completely remove [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) with pages
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
 
 ## Poketube
 
@@ -235,7 +240,7 @@ Available paths:
 
 Limitations:
 
-- To work, you may need to add a script to the [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ)
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
 
 ## Pornhub
 
@@ -257,7 +262,7 @@ Limitations:
 
 ## Twitter
 
-Status: [⚠️] Works with limitations
+Status: [✅] Working
 
 Available (sub)domains:
 
@@ -270,8 +275,9 @@ Available paths:
 
 Limitations:
 
-- To work, you need to add a script to the [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ)
 - The translation in the feed doesn't work (It only works in open videos)
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
 
 ## Rumble
 
@@ -291,7 +297,7 @@ Limitations:
 
 ## Facebook
 
-Status: [⚠️] Works with limitations
+Status: [✅] Working
 
 Available (sub)domains:
 
@@ -304,7 +310,7 @@ Available paths:
 
 Limitations:
 
-- To work, you need to add a script to the [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ)
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
 
 ## Rutube
 
@@ -354,39 +360,6 @@ Available paths:
 
 - /video/VIDEO_ID
 - /embed/VIDEO_ID
-
-## Coursera
-
-Status: [✅] Working
-
-Available (sub)domains:
-
-- `coursera.org`
-
-Available paths:
-
-- /learn/NAME/lecture/XXXX
-
-Limitations:
-
-- You must be logged in to the site
-- If the video doesn't have subtitles in your language, then the translation will not be performed
-
-## Udemy
-
-Status: [⚠️] Works with limitations
-
-Available (sub)domains:
-
-- `udemy.com`
-
-Available paths:
-
-- /course/NAME/learn/lecture/LECTURE_ID
-
-Limitations:
-
-- You must be logged in to the site
 
 ## Eporner
 
@@ -464,7 +437,7 @@ Limitations:
 
 ## Yandex Disk
 
-Status: [⚠️] Works with limitations
+Status: [✅] Working
 
 Available (sub)domains:
 
@@ -476,20 +449,9 @@ Available paths:
 
 Limitations:
 
-- To work, you need to add a script to the [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ)
 - It only works with public links
-
-## Coursehunter
-
-Status: [✅] Working
-
-Available (sub)domains:
-
-- `coursehunter.net`
-
-Available paths:
-
-- /course/COURSE_ID
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
 
 ## OK.ru
 
@@ -625,6 +587,9 @@ Status: [✅] Working
 
 Available (sub)domains:
 
+- `reddit.com`
+- `www.reddit.com`
+- `new.reddit.com`
 - `old.reddit.com`
 
 Available paths:
@@ -634,7 +599,8 @@ Available paths:
 Limitations:
 
 - There are no subtitles
-- To work, you must completely remove [CSP](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) with pages
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
 
 ## Kick
 
@@ -669,6 +635,8 @@ Available paths:
 Limitations:
 
 - There are no subtitles
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
 
 ## Epicgames
 
@@ -701,6 +669,110 @@ Available paths:
 Limitations:
 
 - There are no subtitles
+
+## Odysee
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `odysee.com`
+
+Available paths:
+
+- /@USERNAME/VIDEO_NAME
+
+## Coursehunter
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `coursehunter.net`
+
+Available paths:
+
+- /course/COURSE_ID
+
+## Udemy
+
+Status: [⚠️] Works with limitations
+
+Available (sub)domains:
+
+- `udemy.com`
+
+Available paths:
+
+- /course/NAME/learn/lecture/LECTURE_ID
+
+Limitations:
+
+- You must be logged in to the site
+
+## Coursera
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `coursera.org`
+
+Available paths:
+
+- /learn/NAME/lecture/XXXX
+
+Limitations:
+
+- You must be logged in to the site
+- If the video doesn't have subtitles in your language, then the translation will not be performed
+
+## Sap
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `learning.sap.com`
+
+Available paths:
+
+- /courses/COURSE_NAME
+- /courses/COURSE_NAME/LECTURE_NAME
+
+Limitations:
+
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
+
+## Watchpornto
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `watchporn.to`
+
+Available paths:
+
+- /video/VIDEO_ID/VIDEO_NAME
+- /embed/VIDEO_ID
+
+## Linkedin
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `.linkedin.com`
+- `www.linkedin.com`
+
+Available paths:
+
+- /learning/COURSE_NAME/LECTURE_NAME
+
+Limitations:
+
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
 
 ## Direct link to MP4
 
