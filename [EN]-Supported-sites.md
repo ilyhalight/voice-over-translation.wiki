@@ -111,12 +111,29 @@ Available (sub)domains:
 - `poke.uk2.littlekai.co.uk`
 - `poke.blahai.gay`
 
+## Ricktube
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `ricktube.ru`
+
 ## Vk
 
 Status: [✅] Working
 
 Available (sub)domains:
 
+- `vk.com
+- vk.ru
+- www.vk.com
+- www.vk.ru
+- m.vk.com
+- m.vk.ru`
+- `vkvideo.ru
+- www.vkvideo.ru
+- m.vkvideo.ru`
 - `vk.com`
 - `vk.ru`
 - `www.vk.com`
@@ -127,8 +144,9 @@ Available (sub)domains:
 Available paths:
 
 - /video-xxxxxxxxx_xxxxxxxxx
-- ?z=VIDEO_ID
+- ?z=video-xxxxxxxxx_xxxxxxxxx
 - /video_ext.php?oid=VIDEO_ID_PART_ONE&id=VIDEO_ID_PART_TWO
+- .../playlist/PLAYLIST_ID/video-xxxxxxxxx_xxxxxxxxx
 
 ## 9GAG
 
@@ -206,6 +224,18 @@ Limitations:
 
 - The translation in the feed doesn't work (It only works in open videos)
 
+## Douyin
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `(www.)?douyin.com`
+
+Limitations:
+
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
+
 ## Vimeo
 
 Status: [✅] Working
@@ -219,6 +249,10 @@ Available paths:
 
 - /CHANNEL_ID/VIDEO_ID
 - /VIDEO_ID
+
+Limitations:
+
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
 
 ## Xvideos
 
@@ -673,17 +707,31 @@ Available paths:
 
 - /@USERNAME/VIDEO_NAME
 
-## Coursehunter
+## Coursehunterlike
 
 Status: [✅] Working
 
 Available (sub)domains:
 
 - `coursehunter.net`
+- `coursetrain.net`
+
+## Sap
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `learning.sap.com`
 
 Available paths:
 
-- /course/COURSE_ID
+- /courses/COURSE_NAME
+- /courses/COURSE_NAME/LECTURE_NAME
+
+Limitations:
+
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
 
 ## Udemy
 
@@ -718,23 +766,6 @@ Limitations:
 - You must be logged in to the site
 - If the video doesn't have subtitles in your language, then the translation will not be performed
 
-## Sap
-
-Status: [✅] Working
-
-Available (sub)domains:
-
-- `learning.sap.com`
-
-Available paths:
-
-- /courses/COURSE_NAME
-- /courses/COURSE_NAME/LECTURE_NAME
-
-Limitations:
-
-- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
-
 ## Watchpornto
 
 Status: [✅] Working
@@ -754,8 +785,7 @@ Status: [✅] Working
 
 Available (sub)domains:
 
-- `.linkedin.com`
-- `www.linkedin.com`
+- `(www.)?linkedin.com`
 
 Available paths:
 
@@ -764,6 +794,55 @@ Available paths:
 Limitations:
 
 - To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
+
+## Incestflix
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `(www.)?incestflix.net`
+- `(www.)?incestflix.to`
+- `(www.)?incestflix.com`
+
+Available paths:
+
+- /watch/VIDEO_ID
+
+## Dzen
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `dzen.ru`
+
+## Cloudflarestream
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `watch.cloudflarestream.com`
+- `embed.cloudflarestream.com`
+- `iframe.cloudflarestream.com`
+- `customer-[^.]+.cloudflarestream.com`
+
+## Loom
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `(www.)?loom.com`
+
+## Artstation
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `(www.)?artstation.com`
 
 ## Direct link to MP4/WEBM
 
