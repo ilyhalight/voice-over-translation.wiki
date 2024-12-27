@@ -111,12 +111,29 @@
 - `poke.uk2.littlekai.co.uk`
 - `poke.blahai.gay`
 
+## Ricktube
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `ricktube.ru`
+
 ## Vk
 
 Статус: [✅] Работает
 
 Доступные (под)домены:
 
+- `vk.com
+- vk.ru
+- www.vk.com
+- www.vk.ru
+- m.vk.com
+- m.vk.ru`
+- `vkvideo.ru
+- www.vkvideo.ru
+- m.vkvideo.ru`
 - `vk.com`
 - `vk.ru`
 - `www.vk.com`
@@ -127,8 +144,9 @@
 Доступные пути:
 
 - /video-xxxxxxxxx_xxxxxxxxx
-- ?z=VIDEO_ID
+- ?z=video-xxxxxxxxx_xxxxxxxxx
 - /video_ext.php?oid=VIDEO_ID_PART_ONE&id=VIDEO_ID_PART_TWO
+- .../playlist/PLAYLIST_ID/video-xxxxxxxxx_xxxxxxxxx
 
 ## 9GAG
 
@@ -206,6 +224,18 @@
 
 - Не работает перевод в ленте (Работает только в открытых видео)
 
+## Douyin
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `(www.)?douyin.com`
+
+Ограничения:
+
+- Для гарантированной работы скрипта необходимо [включить настройку "Обход Media CSP"](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) в расширение или удалить CSP другим способом
+
 ## Vimeo
 
 Статус: [✅] Работает
@@ -219,6 +249,10 @@
 
 - /CHANNEL_ID/VIDEO_ID
 - /VIDEO_ID
+
+Ограничения:
+
+- Для гарантированной работы скрипта необходимо [включить настройку "Обход Media CSP"](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) в расширение или удалить CSP другим способом
 
 ## Xvideos
 
@@ -673,17 +707,31 @@
 
 - /@USERNAME/VIDEO_NAME
 
-## Coursehunter
+## Coursehunterlike
 
 Статус: [✅] Работает
 
 Доступные (под)домены:
 
 - `coursehunter.net`
+- `coursetrain.net`
+
+## Sap
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `learning.sap.com`
 
 Доступные пути:
 
-- /course/COURSE_ID
+- /courses/COURSE_NAME
+- /courses/COURSE_NAME/LECTURE_NAME
+
+Ограничения:
+
+- Для гарантированной работы скрипта необходимо [включить настройку "Обход Media CSP"](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) в расширение или удалить CSP другим способом
 
 ## Udemy
 
@@ -718,23 +766,6 @@
 - Необходимо быть авторизованным на сайте
 - Если у видео нет субтитров на вашем языке, то перевод не будет выполнен
 
-## Sap
-
-Статус: [✅] Работает
-
-Доступные (под)домены:
-
-- `learning.sap.com`
-
-Доступные пути:
-
-- /courses/COURSE_NAME
-- /courses/COURSE_NAME/LECTURE_NAME
-
-Ограничения:
-
-- Для гарантированной работы скрипта необходимо [включить настройку "Обход Media CSP"](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) в расширение или удалить CSP другим способом
-
 ## Watchpornto
 
 Статус: [✅] Работает
@@ -754,8 +785,7 @@
 
 Доступные (под)домены:
 
-- `.linkedin.com`
-- `www.linkedin.com`
+- `(www.)?linkedin.com`
 
 Доступные пути:
 
@@ -764,6 +794,55 @@
 Ограничения:
 
 - Для гарантированной работы скрипта необходимо [включить настройку "Обход Media CSP"](https://github.com/ilyhalight/voice-over-translation/wiki/%5BRU%5D-FAQ) в расширение или удалить CSP другим способом
+
+## Incestflix
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `(www.)?incestflix.net`
+- `(www.)?incestflix.to`
+- `(www.)?incestflix.com`
+
+Доступные пути:
+
+- /watch/VIDEO_ID
+
+## Dzen
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `dzen.ru`
+
+## Cloudflarestream
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `watch.cloudflarestream.com`
+- `embed.cloudflarestream.com`
+- `iframe.cloudflarestream.com`
+- `customer-[^.]+.cloudflarestream.com`
+
+## Loom
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `(www.)?loom.com`
+
+## Artstation
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+
+- `(www.)?artstation.com`
 
 ## Direct link to MP4/WEBM
 
