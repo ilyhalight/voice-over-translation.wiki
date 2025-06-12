@@ -210,6 +210,105 @@ https://gist.githubusercontent.com/ilyhalight/94313e32c9e5efa791de82306c390d5f/r
 
 </details>
 
+## Как использовать расширение в [qutebrowser](https://github.com/qutebrowser/qutebrowser/)?
+
+1. Установите [qutebrowser](https://qutebrowser.org/doc/install.html)
+
+2. Введите в браузере команду `:version`. На открывшейся странице найдите путь `Paths` - `data`
+
+<details>
+ <summary>Как выглядит</summary>
+ 
+![изображение](https://github.com/user-attachments/assets/e660bba8-45e9-40e8-9598-7178160d3c10)
+
+</details>
+
+3. Скопируйте найденный путь и добавьте к нему в конце `/greasemonkey`
+
+<details>
+ <summary>Пример</summary>
+
+Значение `data`: `/home/username/.local/share/qutebrowser`
+ 
+Финальный путь: `/home/username/.local/share/qutebrowser/greasemonkey`
+
+</details>
+
+4. Закройте браузер
+
+5. Создайте новый файл `vot.user.js` в полученном пути
+
+6. Вставьте в только что созданный файл `vot.user.js` весь код из удаленного файла [vot.user.js](https://github.com/ilyhalight/voice-over-translation/blob/master/dist/vot.user.js)
+
+<details>
+ <summary>Правильное копирование кода</summary>
+ 
+![изображение](https://github.com/user-attachments/assets/86d51e56-b219-4e5a-b8f4-63906fc4f133)
+
+</details>
+
+7. Откройте локальный файл `vot.user.js`
+
+8. Найдите в файле объявление функции `traverseDOM` (не перепутайте с вызовом функции)
+
+<details>
+ <summary>Как примерно выглядит эта функция</summary>
+ 
+![изображение](https://github.com/user-attachments/assets/5faa8569-2269-495e-9577-fbed5ebe8d2f)
+
+</details>
+
+9. Замените код функции `traverseDOM` на
+
+<details>
+ <summary>Обновленный код</summary>
+
+```js
+traverseDOM(root) {
+  if (!root) return;
+  const elements = [root];
+
+  if (root.querySelectorAll) {
+    elements.push(...root.querySelectorAll("*"));
+  }
+
+  for (const element of elements) {
+    if (element instanceof HTMLVideoElement) {
+      this.checkVideoState(element);
+    }
+
+    if (element.shadowRoot) {
+      this.traverseDOM(element.shadowRoot);
+    }
+  }
+}
+```
+
+</details>
+
+10. Чтобы исправить сохранение настроек найдите в коде `this.supportGM = ` и `this.supportGMPromises =` и замените код (значения), который идет после них на `false`
+
+<details>
+ <summary>Было / Стало</summary>
+ 
+![было](https://github.com/user-attachments/assets/489c845a-180e-49bc-b197-22a8b735f680)
+
+![стало](https://github.com/user-attachments/assets/116e460f-5f63-4da4-9438-d6f3eda0e4d8)
+
+</details>
+
+11. Сохраните файл
+
+12. Запустите браузер с помощью команды `qutebrowser --debug --logfilter greasemonkey,js`, это нужно, чтобы все логи от расширения и браузерной консоли показывались в вашем терминале. После тестов вы можете запускать браузер как обычно
+
+13. Перейдите на нужный сайт с видео (шаги 13-15 нужно выполнить один раз для каждого сайта)
+
+14. Дождитесь появления кнопки перевода и откройте меню скрипта.
+
+15. В меню скрипта установите значение `Включено` для функции `Режим проксирования` (`Proxying mode`) т.к. без этого вы будете получать ошибку при попытке запросить перевод
+
+16. Готово. Шаги 13-15 нужно выполнять один раз для каждого сайта
+
 ## Я хочу создать и использовать свой vot-worker, что мне делать?
 
 Для деплоя своего vot-worker рекомендуем ознакомиться с репозиторием [vot-worker](https://github.com/FOSWLY/vot-worker). Подробная инструкция описана в соответствующей папке внутри репозитория воркера.
