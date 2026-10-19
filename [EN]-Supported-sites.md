@@ -11,6 +11,7 @@ Available (sub)domains:
 - `www.youtube.com`
 - `www.youtube-nocookie.com`
 - `www.youtubekids.com`
+- `music.youtube.com`
 
 Available paths:
 
@@ -35,7 +36,6 @@ Available (sub)domains:
 - `invidious.nerdvpn.de`
 - `invidious.protokolla.fi`
 - `invidious.materialio.us`
-- `iv.melmac.space`
 
 Available paths:
 
@@ -173,16 +173,6 @@ Status: [✅] Working
 Available (sub)domains:
 
 - `proxitok.pabloferreiro.es`
-- `proxitok.pussthecat.org`
-- `tok.habedieeh.re`
-- `proxitok.esmailelbob.xyz`
-- `proxitok.privacydev.net`
-- `tok.artemislena.eu`
-- `tok.adminforge.de`
-- `tt.vern.cc`
-- `cringe.whatever.social`
-- `proxitok.lunar.icu`
-- `proxitok.privacy.com.de`
 
 Available paths:
 
@@ -308,6 +298,16 @@ Available paths:
 
 - /video/VIDEO_ID
 - /videos/VIDEO_ID
+
+## Joidatabase
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `s1.the-joi-database.com`
+- `the-joi-database.com`
+- `www.the-joi-database.com`
 
 ## Picarto
 
@@ -450,6 +450,12 @@ Available (sub)domains:
 
 - `my.mail.ru`
 
+Available paths:
+
+- /v/NICKNAME/video/...
+- /mail/NICKNAME/video/...
+- video/embed/VIDEO_ID
+
 ## Bitchute
 
 Status: [✅] Working
@@ -583,6 +589,10 @@ Available (sub)domains:
 
 - `ok.ru`
 
+Available paths:
+
+- /video/VIDEO_ID
+
 ## Google Drive
 
 Status: [✅] Working
@@ -607,7 +617,6 @@ Available (sub)domains:
 
 - `banned.video`
 - `www.banned.video`
-- `madmaxworld.tv`
 
 Available paths:
 
@@ -703,9 +712,7 @@ Status: [✅] Working
 
 Available (sub)domains:
 
-- `kodik.info`
-- `kodik.biz`
-- `kodik.cc`
+- `kodikplayer.com`
 
 ## Patreon
 
@@ -804,6 +811,10 @@ Available (sub)domains:
 
 - `coursehunter.net`
 - `coursetrain.net`
+
+Available paths:
+
+- /course/COURSE_ID
 
 ## Sap
 
@@ -904,23 +915,6 @@ Limitations:
 
 - To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
 
-## Incestflix
-
-Status: [✅] Working
-
-Available (sub)domains:
-
-- `incestflix.net`
-- `incestflix.to`
-- `incestflix.com`
-- `www.incestflix.net`
-- `www.incestflix.to`
-- `www.incestflix.com`
-
-Available paths:
-
-- /watch/VIDEO_ID
-
 ## Dzen
 
 Status: [✅] Working
@@ -993,6 +987,15 @@ Available (sub)domains:
 
 - `rt.com`
 - `www.rt.com`
+
+## Noodlemagazine
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `noodlemagazine.com`
+- `hot.noodlemagazine.com`
 
 ## Bitview
 
@@ -1078,6 +1081,18 @@ Available paths:
 
 - /f/VIDEO_ID
 
+## Kinopoisk
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `kinopoisk.ru`
+
+Limitations:
+
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
+
 ## Imdb
 
 Status: [✅] Working
@@ -1145,6 +1160,7 @@ Available (sub)domains:
 Available paths:
 
 - /content/i2cs/*
+- /authoring-resources/*
 
 ## Mediafile
 
@@ -1155,6 +1171,34 @@ Available (sub)domains:
 - `mediafile.cc`
 - `www.mediafile.cc`
 
+## Skilljar
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `skilljar.com`
+
+## Dropout
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `watch.dropout.tv`
+
+Limitations:
+
+- To ensure that the script works, you need to [enable the "Bypass Media CSP" setting](https://github.com/ilyhalight/voice-over-translation/wiki/%5BEN%5D-FAQ) in the extension or delete the CSP in another way
+
+## Wistia
+
+Status: [✅] Working
+
+Available (sub)domains:
+
+- `fast.wistia.net`
+
 ## Direct link to MP4/WEBM
 
 Status: [✅] Working
@@ -1162,3 +1206,12 @@ Status: [✅] Working
 Available (sub)domains:
 
 - `any`
+
+Available paths:
+
+- /*.mp4
+- /*.webm
+
+Limitations:
+
+- Local videos can't be translated
