@@ -1,4 +1,4 @@
-**Effective Date:** July 26, 2026
+**Effective Date:** Oct 19, 2026
 
 ## Overview
 
@@ -6,7 +6,7 @@ This extension is designed to provide AI-powered voice-over translation and subt
 
 ## Information We Collect
 
-Nothing
+Technical errors that occur while the extension is running are collected. This data is anonymized and does not contain any sensitive information. You can disable this in the settings at any time.
 
 ## Network Requests
 
